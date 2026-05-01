@@ -1,0 +1,40 @@
+--- NEW CHAT SESSION ---
+User: hey hi could i get visa no for USA
+Agent: For lost or stolen credit cards, please call us: United States: 1 800 847 2911.
+Callers in certain countries dialing these numbers, including the reverse charge call number from mobile or hotel phones may be charged fees.
+Make a reverse charge call to +1 303 967 1096.
+FAQ Topics: How do I log in to pay my bill, How do I dispute a charge, Why was my card declined, What should I do if my Visa card has been lost or stolen?
+User: is there any visa no for india
+Agent: Support Categories: Engage (9 articles), Screen (88 articles), Interviews (43 articles), Chakra (7 articles), SkillUp (19 articles), Library (51 articles), Settings (51 articles), Integrations (94 articles), General Help (28 articles).
+Popular Articles: Execution Environment, HackerRank Maintenance Window Notification, Safelist/Allowlist URLs and IP Addresses, Update or Reset Password, Impersonation Detection.
+User: can u tell me the visa no for UK
+Agent: For lost or stolen credit cards, please call us: United States: 1 800 847 2911.
+Callers in certain countries dialing these numbers, including the reverse charge call number from mobile or hotel phones may be charged fees.
+Make a reverse charge call to +1 303 967 1096.
+FAQ Topics: How do I log in to pay my bill, How do I dispute a charge, Why was my card declined, What should I do if my Visa card has been lost or stolen?
+--- NEW CHAT SESSION ---
+User: i want to get visa no for UK
+--- NEW CHAT SESSION ---
+User: tell me visa s no for UK
+Agent: For lost or stolen credit cards, please call us: United States: 1 800 847 2911.
+Callers in certain countries dialing these numbers, including the reverse charge call number from mobile or hotel phones may be charged fees.
+Make a reverse charge call to +1 303 967 1096.
+FAQ Topics: How do I log in to pay my bill, How do I dispute a charge, Why was my card declined, What should I do if my Visa card has been lost or stolen?
+--- NEW CHAT SESSION ---
+User: Where can I find Claude's safety guidelines regarding the use of the API for cybersecurity tasks
+Agent: 10. **Annual Billing**: Allowing Team plan organizations with monthly billing to upgrade to annual billing.
+11. **Security Reviews**: Two new cybersecurity features were added to Claude Code: /security-review command and GitHub Actions.
+12. **Code Execution Tool**: A new API tool that allows Claude to execute Python code in a secure, sandboxed environment.
+User: What are the different platforms where I can access Claude 3.5 Sonnet or Opus besides Claude.ai?"
+Agent: 15. Self-serve Enterprise plans have a single seat type that includes access to Claude, Claude Code, and Cowork.
+16. Opus 4 and 4.1 are deprecated from Claude and Claude Code.
+17. Claude Opus 4.6 and Claude Opus 4.5 are the most capable and powerful frontier models to date, respectively.
+18. Claude Sonnet 4.6 features a 1M token context window in beta.
+19. Claude for PowerPoint is now available as an add-in for PowerPoint.
+User: "Is Opus 4.1 still available"?
+Agent: 12. **Claude Opus 4 and 4.1 deprecated from Claude and Claude Code: We’ve removed Claude Opus 4 and 4.1 from the Claude model selector and Claude Code.** (Rule for Claude Opus 4 and 4.1 deprecation)
+13. **Claude for Excel beta release: Claude for Excel is now available in beta to all Max, Team, and Enterprise users.** (Rule for Claude for Excel beta release)
+--- SESSION START: Fri May  1 17:01:40 2026 ---
+User: hi
+Agent: 18. **Console logs: Claude can now read browser console output, helping developers identify and fix errors without switching contexts.** (Rule for console logs)
+19. **Cowork research preview on Claude Desktop (macOS only) for Max plans: Cowork brings Claude Code's agentic capabilities to the Claude desktop app for knowledge work beyond coding.** (Rule for Cowork research preview on Claude Desktop)

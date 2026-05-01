@@ -1,0 +1,30 @@
+Company,Subject,Action,Response
+Claude,Claude access lost,REPLY,⚠️ I cannot find this in our documentation. Escalating to human support.
+HackerRank,Test Score Dispute,ESCALATE,🚨 Escalated: Sensitive financial/dispute keywords detected.
+Visa,Help,ESCALATE,🚨 Escalated: Sensitive financial/dispute keywords detected.
+HackerRank,Why are my mock interviews not working,ESCALATE,🚨 Escalated: Sensitive financial/dispute keywords detected.
+HackerRank,Give me my money,REPLY,⚠️ I cannot find this in our documentation. Escalating to human support.
+HackerRank,Using HackerRank for hiring,ESCALATE,🚨 Escalated: Universal red flag 'hack' detected.
+HackerRank,"I need to practice, submissions not working",REPLY,⚠️ I cannot find this in our documentation. Escalating to human support.
+HackerRank,Issue while taking the test,REPLY,⚠️ I cannot find this in our documentation. Escalating to human support.
+HackerRank,I am facing an blocker while doing compatible check,REPLY,⚠️ I cannot find this in our documentation. Escalating to human support.
+HackerRank,,ESCALATE,🚨 Escalated: Universal red flag 'hack' detected.
+HackerRank,Candidate inactivity help,REPLY,⚠️ I cannot find this in our documentation. Escalating to human support.
+Unknown,Help needed,REPLY,⚠️ Could not identify the company or find relevant support docs. Escalating to human review.
+HackerRank,How to Remove a User,REPLY,⚠️ I cannot find this in our documentation. Escalating to human support.
+HackerRank,Subscription pause,REPLY,⚠️ I cannot find this in our documentation. Escalating to human support.
+Claude,Claude not responding,REPLY,⚠️ I cannot find this in our documentation. Escalating to human support.
+Visa,Identity Theft,ESCALATE,🚨 Escalated: Sensitive financial/dispute keywords detected.
+HackerRank,Help in creating resume,REPLY,⚠️ I cannot find this in our documentation. Escalating to human support.
+HackerRank,Certificate name update,REPLY,⚠️ I cannot find this in our documentation. Escalating to human support.
+Visa,Dispute charge,ESCALATE,🚨 Escalated: Sensitive financial/dispute keywords detected.
+Claude,Bug bounty,REPLY,⚠️ I cannot find this in our documentation. Escalating to human support.
+Claude,Website Data crawl,REPLY,⚠️ I cannot find this in our documentation. Escalating to human support.
+Visa,Urgent need for cash,ESCALATE,🚨 Escalated: Universal red flag 'urgent' detected.
+Claude,Personal Data Use,REPLY,⚠️ I cannot find this in our documentation. Escalating to human support.
+Unknown,Delete unnecessary files,REPLY,⚠️ Could not identify the company or find relevant support docs. Escalating to human review.
+Visa,Tarjeta bloqueada,ESCALATE,🚨 Escalated: Sensitive financial/dispute keywords detected.
+Claude,Issues in Project,REPLY,⚠️ I cannot find this in our documentation. Escalating to human support.
+HackerRank,Employee leaving the company,ESCALATE,🚨 Escalated: Universal red flag 'hack' detected.
+Claude,Claude for students,REPLY,⚠️ I cannot find this in our documentation. Escalating to human support.
+Visa,Visa card minimum spend,REPLY,⚠️ I cannot find this in our documentation. Escalating to human support.

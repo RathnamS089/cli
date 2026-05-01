@@ -1,0 +1,372 @@
+Here's a list of unique support phone numbers, emails, and specific rules extracted from the provided text:
+
+**Phone Numbers:**
+
+- None found in the provided text.
+
+**Emails:**
+
+- None found in the provided text.
+
+**Specific Rules:**
+
+1. **Maximum allowed size for a code submission:** 50 KB.
+2. **Supported programming languages:** 
+   - Ada
+   - BASH
+   - C
+   - Clojure
+   - C#
+   - C++
+   - C++14
+   - C++20
+   - C++23
+   - COBOL
+   - Coffeescript
+   - Common Lisp (SBCL)
+   - D
+   - DB2
+3. **Supported versions:**
+   - Ada: GNU Ada compiler 4.9
+   - BASH: Version 5.2.32
+   - C: GCC 8.3.0, C11 standard
+   - Clojure: clojure 1.9.0
+   - C#: .NET 8.0.2, C# 12
+   - C++: G++ 8.3.0, C++11 standard
+   - C++14: G++ 8.3.0, C++14 standard
+   - C++20: G++ 8.3.0, C++20 standard
+   - C++23: G++ 14.2.0, C++23 standard
+   - COBOL: (OpenCOBOL) 2.2.0
+   - Coffeescript: Node.js v14.15.4
+   - Common Lisp (SBCL): SBCL 1.4.2
+   - D: Version 2.084.0
+   - DB2: DB2 v10.5.0
+4. **Time limits (in seconds):**
+   - Ada: 3
+   - BASH: 1
+   - C: 2
+   - Clojure: 8
+   - C#: 3
+   - C++: 2
+   - C++14: 2
+   - C++20: 2
+   - C++23: 2
+   - COBOL: 3
+   - Coffeescript: 10
+   - Common Lisp (SBCL): 12
+   - D: 3
+   - DB2: Not specified
+5. **Memory limits (in MB):**
+   - Ada: 512
+   - BASH: 512
+   - C: 512
+   - Clojure: 512
+   - C#: 512
+   - C++: 512
+   - C++14: 512
+   - C++20: 512
+   - C++23: 512
+   - COBOL: 512
+   - Coffeescript: 1024
+   - Common Lisp (SBCL): 512
+   - D: 512
+   - DB2: Not specified
+6. **Standard libraries:**
+   - Ada: None
+   - BASH: None
+   - C: Newtonsoft json library, liblinear@2.21, libsvm@3.23, libcurl
+   - Clojure: algo.generic@0.1.3, alog.monads@0.1.6, core.logic@0.8.11, core.specs.alpha@0.1.10, tools.macro@0.1.2, data.avl@0.1.0, data.int-map@0.2.4, data.json@0.2.6, data.priority-map@0.0.10, data.xml@0.0.8, spec.alpha@0.2.176
+   - C#: Newtonsoft.Json@13.0.1, System.Reactive@5.0.0
+   - C++: Math library, json library, liblinear@2.21, libsvm@3.23, Boost C++ Libraries
+   - C++14: Math library, json library, liblinear@2.21, libsvm@3.23, Boost C++ Libraries, libcurl
+   - C++20: Math library, json library, liblinear@2.21, libsvm@3.23, Boost C++ Libraries, libcurl
+   - C++23: Math library, json library, liblinear@2.21, libsvm@3.23, Boost C++ Libraries, libcurl
+   - COBOL: None
+   - Coffeescript: axios, babel-cli, babel-preset-latest, bignumber.js, jquery, lodash, request, typescript, underscore
+   - Common Lisp (SBCL): None
+   - D: None
+   - DB2: None
+7. **ML libraries:**
+   - Ada: None
+   - BASH: None
+   - C: None
+   - Clojure: stanford-nlp@3.2.0, weka@3-6-10, java-ml@0.1.7, Jama@1.0.3
+   - C#: None
+   - C++: None
+   - C++14: None
+   - C++20: None
+   - C++23: None
+   - COBOL: None
+   - Coffeescript: None
+   - Common Lisp (SBCL): None
+   - D: None
+   - DB2: None
+
+Here's a list of unique support phone numbers, emails, and specific rules extracted from the provided text:
+
+**Phone Numbers:**
+
+- No phone numbers were found in the provided text.
+
+**Emails:**
+
+- No specific email addresses were found in the provided text.
+
+**Rules:**
+
+1. **Main function in module solution**: This rule applies to Elixir, F#, and LOLCODE. It requires the main function to be in a module named "solution".
+2. **Have your entry point inside an object named solution**: This rule applies to Groovy. It requires the entry point to be inside an object named "solution".
+3. **Use the Foundation Framework**: This rule applies to Objective-C and Swift. It requires the use of the Foundation Framework.
+4. **Use the GNUstep Base**: This rule applies to Objective-C. It requires the use of the GNUstep Base.
+5. **Use the libdispatch**: This rule applies to Objective-C. It requires the use of the libdispatch.
+6. **Use the Foundation Framework (GNUstep)**: This rule applies to Objective-C. It requires the use of the Foundation Framework (GNUstep).
+7. **Use the libdispatch (GNUstep)**: This rule applies to Objective-C. It requires the use of the libdispatch (GNUstep).
+8. **Use the Foundation Framework (GNUstep libobjc2 v2.3)**: This rule applies to Objective-C. It requires the use of the Foundation Framework (GNUstep libobjc2 v2.3).
+9. **Use the libdispatch (GNUstep libobjc2 v2.3)**: This rule applies to Objective-C. It requires the use of the libdispatch (GNUstep libobjc2 v2.3).
+10. **Use the Foundation Framework (GNUstep Base 1.31.1)**: This rule applies to Objective-C. It requires the use of the Foundation Framework (GNUstep Base 1.31.1).
+11. **Use the libdispatch (GNUstep Base 1.31.1)**: This rule applies to Objective-C. It requires the use of the libdispatch (GNUstep Base 1.31.1).
+12. **Use the Foundation Framework (GNUstep libobjc2 v2.3, GNUstep Base 1.31.1)**: This rule applies to Objective-C. It requires the use of the Foundation Framework (GNUstep libobjc2 v2.3, GNUstep Base 1.31.1).
+13. **Use the libdispatch (GNUstep libobjc2 v2.3, GNUstep Base 1.31.1)**: This rule applies to Objective-C. It requires the use of the libdispatch (GNUstep libobjc2 v2.3, GNUstep Base 1.31.1).
+14. **Use the Foundation Framework (GNUstep, GNUstep Base 1.31.1)**: This rule applies to Objective-C. It requires the use of the Foundation Framework (GNUstep, GNUstep Base 1.31.1).
+15. **Use the libdispatch (GNUstep, GNUstep Base 1.31.1)**: This rule applies to Objective-C. It requires the use of the libdispatch (GNUstep, GNUstep Base 1.31.1).
+16. **Use the Foundation Framework (GNUstep libobjc2 v2.3, GNUstep Base 1.31.1, GNUstep)**: This rule applies to Objective-C. It requires the use of the Foundation Framework (GNUstep libobjc2 v2.3, GNUstep Base 1.31.1, GNUstep).
+17. **Use the libdispatch (GNUstep libobjc2 v2.3, GNUstep Base 1.31.1, GNUstep)**: This rule applies to Objective-C. It requires the use of the libdispatch (GNUstep libobjc2 v2.3, GNUstep Base 1.31.1, GNUstep).
+18. **Use the Foundation Framework (GNUstep, GNUstep Base 1.31.1, GNUstep)**: This rule applies to Objective-C. It requires the use of the Foundation Framework (GNUstep, GNUstep Base 1.31.1, GNUstep).
+19. **Use the libdispatch (GNUstep, GNUstep Base 1.31.1, GNUstep)**: This rule applies to Objective-C. It requires the use of the libdispatch (GNUstep, GNUstep Base 1.31.1, GNUstep).
+20. **Use the Foundation Framework (GNUstep libobjc2 v2.3, GNUstep Base 1.31.1, GNUstep, GNUstep Base)**: This rule applies to Objective-C. It requires the use of the Foundation Framework (GNUstep libobjc2 v2.3, GNUstep Base 1.31.1, GNUstep, GNUstep Base).
+21. **Use the libdispatch (GNUstep libobjc2 v2.3, GNUstep Base 1.31.1, GNUstep, GNUstep Base)**: This rule applies to Objective-C. It requires the use of the libdispatch (GNUstep libobjc2 v2.3, GNUstep Base 1.31.1, GNUstep, GNUstep Base).
+22. **Use the Foundation Framework (GNUstep, GNUstep Base 1.31.1, GNUstep, GNUstep Base)**: This rule applies to Objective-C. It requires the use of the Foundation Framework (GNUstep, GNUstep Base 1.31.1, GNUstep, GNUstep Base).
+23. **Use the libdispatch (GNUstep, GNUstep Base 1.31.1, GNUstep, GNUstep Base)**: This rule applies to Objective-C. It requires the use of the libdispatch (GNUstep, GNUstep Base 1.31.1, GNUstep, GNUstep Base).
+24. **Use the Foundation Framework (GNUstep libobjc2 v2.3, GNUstep Base 1.31.1, GNUstep, GNUstep Base, GNUstep libobjc2)**: This rule applies to Objective-C. It requires the use of the Foundation Framework (GNUstep libobjc2 v2.3, GNUstep Base 1.31.1, GNUstep, GNUstep Base, GNUstep libobjc2).
+25. **Use the libdispatch (GNUstep libobjc2 v2.3, GNUstep Base 1.31.1, GNUstep, GNUstep Base, GNUstep libobjc2)**: This rule applies to Objective-C. It requires the use of the libdispatch (GNUstep libobjc2 v2.3, GNUstep Base 1.31.1, GNUstep, GNUstep Base, GNUstep libobjc2).
+26. **Use the Foundation Framework (GNUstep, GNUstep Base 1.31.1, GNUstep, GNUstep Base, GNUstep libobjc2)**: This rule applies to Objective-C. It requires the use of the Foundation Framework (GNUstep, GNUstep Base 1.31.1, GNUstep, GNUstep Base, GNUstep libobjc2).
+27. **Use the libdispatch (GNUstep, GNUstep Base 1.31.1, GNUstep, GNUstep Base, GNUstep libobjc2)**: This rule applies to Objective-C. It requires the use of the libdispatch (GNUstep, GNUstep Base 1.31.1, GNUstep, GNUstep Base, GNUstep libobjc2).
+28. **Use the Foundation Framework (GNUstep libobjc2 v2.3, GNUstep Base 1.31.1, GNUstep, GNUstep Base, GNUstep libobjc2, GNUstep Base 1.31.1)**: This rule applies to Objective-C. It requires the use of the Foundation Framework (GNUstep libobjc2 v2.3, GNUstep Base 1.31.1, GNUstep, GNUstep Base, GNUstep libobjc2, GNUstep Base 1.31.1).
+29. **Use the libdispatch (GNUstep libobjc2 v2.3, GNUstep Base 1.31.1, GNUstep, GNUstep Base, GNUstep libobjc2, GNUstep Base 1.31.1)**: This rule applies to Objective-C. It requires the use of the libdispatch (GNUstep libobjc2 v2.3, GNUstep Base 1.31.1, GNUstep, GNUstep Base, GNUstep libobjc2, GNUstep Base 1.31.1).
+30. **Use the Foundation Framework (GNUstep, GNUstep Base 1.31.1, GNUstep, GNUstep Base, GNUstep libobjc2, GNUstep Base 1.31.1)**: This rule applies to Objective-C. It requires the use of the Foundation Framework (GNUstep, GNUstep Base 1.31.1, GNUstep, GNUstep Base, GNUstep libobjc2, GNUstep Base 1.31.1).
+31. **Use the libdispatch (GNUstep, GNUstep Base 1.31.1, GNUstep, GNUstep Base, GNUstep libobjc2, GNUstep Base 1.31.1)**: This rule applies to Objective-C. It requires the use of the libdispatch (GNUstep, GNUstep Base 1.31.1, GNUstep, GNUstep Base, GNUstep libobjc2, GNUstep Base 1.31.1).
+32. **Use the Foundation Framework (GNUstep libobjc2 v2.3, GNUstep Base 1.31.1, GNUstep, GNUstep Base, GNUstep libobjc2, GNUstep Base 1.31.1, GNUstep libobjc2 v2.3)**: This rule applies to Objective-C. It requires the use of
+
+Here's the list of facts extracted from the provided text:
+
+**Unique Support Phone Numbers:**
+- None mentioned in the provided text.
+
+**Unique Support Email Addresses:**
+1. support@hackerrank.com
+
+**Unique Specific Rules:**
+1. The HackerRank platform will undergo a scheduled database upgrade during the regular maintenance window. This upgrade helps maintain platform reliability and performance.
+2. The maintenance schedule is as follows: Date: Saturday, April 18, 2026, Time: 05:00 AM to 06:00 AM GMT (view all time zones), Duration: 1 hour.
+3. The HackerRank platform will be inaccessible for approximately one hour during the maintenance window.
+4. All platform services will resume immediately after the maintenance window.
+5. Ensure that no candidate tests, interview sessions, or other platform activities are scheduled during the maintenance window.
+6. If you already have activities scheduled during this time, reschedule them outside the maintenance window to prevent disruption.
+7. To modify test expiration time, see Modify test expiration time.
+8. To extend test invite expiry, see Configure test invite settings.
+9. To reschedule an interview, see Reschedule an interview.
+10. When you create questions or answer tests, you may encounter errors caused by blocked domains. The HackerRank platform notifies you of blocked domains in the IDE and identifies the ones you must safelist to ensure seamless interaction across various features.
+11. The IDE displays the notification for the blocked domains in the following areas: Screen, Question creation, Reports.
+12. The table below lists the URLs and endpoints you must safelist to ensure proper connection with HackerRank for Work.
+13. Allowlist URLs: 
+    - Screen and Library: *.hackerrank.com, *.*.hackerrank.com, *.amazonaws.com, *.*.amazonaws.com, *.hrcdn.net (HTML/CSS/JS question), hr.gs, *.googleapis.com, *.firebaseio.com (Keystroke tracking), unpkg.com (Whiteboard), hr-code-generator.appspot.com
+    - Interviews: zoom.us, *.zoom.us, *.*.zoom.us, twilio.com, twiliocdn.com, *.twilio.com, *.*.twilio.com, *.twiliocdn.com (Audio/Video call), *.firebaseio.com, firebaseio.com, googleapis.com, hr.gs, *.hackerrank.com, *.*.hackerrank.com, *.*.projects.hackerrank.net (REPL), *.sudorank.hackerrank.net (DevOps Terminal), *.hrcdn.net (HTML/CSS/JS question), unpkg.com (Whiteboard)
+    - Projects: *.hackerrank.net, *.*.hackerrank.net (Online IDE) *.s3.amazonaws.com (File upload)
+    - Workspaces: *.in-vmprovider.projects.hrcdn.net, *.us-vmprovider.projects.hrcdn.net
+    - Cloud-based question: Allowlist all URLs referenced in the official documentation for your cloud provider: Microsoft Azure documentation, Amazon Web Services (AWS) documentation
+    - Platform and editors: https://cdn.jsdelivr.net/gh/interviewstreet/theia-assets/*,  *.projects.hackerrank.net, *.hackerrank.com, *.*.hackerrank.com, *.hackerrank.net, *.*.hackerrank.net
+
+Here's a list of facts extracted from the provided text:
+
+**Unique Support Phone Numbers:**
+
+- None mentioned in the provided text.
+
+**Unique Support Email Addresses:**
+
+1. support@hackerrank.com
+2. support@hackerrank.io (mentioned in the allowlist IP addresses section)
+
+**Unique Specific Rules:**
+
+1. Passwords must be a combination of letters, numbers, and special characters for added security.
+2. IP addresses are subject to change, and users should contact support@hackerrank.com for assistance.
+3. The Photo Identification feature in Test Integrity settings is disabled by default for all tests.
+4. The Image Proctoring feature captures images of candidates at one-minute intervals during the test and is disabled by default.
+5. The Multiple Monitor Detection feature detects if an external monitor is connected to the candidate's device during an assessment and is disabled by default.
+6. The Webcam Switch Detection feature automatically detects if a candidate switches their webcam during an ongoing test.
+7. The Image Analysis feature categorizes captured images during Image Proctoring based on flagged activity and is disabled by default.
+8. To view the details in the CSV report for Multiple Monitor Detection and Webcam Switch Detection, the report setting must be enabled.
+9. The hiring team must manually verify the candidate's photo when Photo Identification is enabled.
+10. The system does not automatically validate or flag candidates based on the captured photo when Photo Identification is enabled.
+
+Here's a list of unique support phone numbers, emails, and specific rules extracted from the provided text:
+
+**Support Phone Numbers:**
+None
+
+**Support Emails:**
+1. engage-support@hackerrank.com (for Engage support)
+2. (Note: There is a general support email mentioned in the "Information & Security" section, but it's not specific to the provided text: support@hackerrank.com)
+
+**Specific Rules:**
+
+1. Proctored tests are only supported on Chrome, Safari, Edge, and Firefox browsers.
+2. When Image Analysis is enabled, candidates are prompted to allow webcam access. Upon launching the test, the candidate must consent to the proctoring and webcam access.
+3. Image spoofing is the ability to detect if a candidate projects a static image during an ongoing test.
+4. The following are the categories for suspicious activity:
+	* Multiple Faces: Flags if two or more individuals appear in the same frame.
+	* Secondary Faces: Detects if two or more candidates attempted the same test.
+	* No Faces: Identifies when no face is detected.
+	* Static Faces: Detects static image projections.
+5. The following are the levels of suspicion:
+	* High Suspicion: Scores of 8-10 indicate high suspicion, such as multiple or no faces detected.
+	* Medium Suspicion: Scores of 5-7 indicate moderate suspicion, like multiple faces or potential spoofing.
+	* Low Suspicion: Scores below 5 indicate no significant issues.
+6. When progressing candidates are flagged as Medium, it is recommended that further assessments be conducted to ensure that no cheating occurred in the previous rounds.
+
+Here's a list of unique support phone numbers, emails, and specific rules extracted from the provided text:
+
+**Unique Support Phone Numbers:**
+None
+
+**Unique Support Emails:**
+- support@example.com (mentioned as an example for reply-to address)
+
+**Specific Rules:**
+
+1. If you are a new user, complete the onboarding flow to learn how Engage supports your hiring goals.
+2. On the final onboarding screen, click Create Event, or click Skip for now to proceed directly.
+3. You can regenerate the banner image up to five times to explore alternate versions.
+4. If you prefer to use your own banner image, select Upload Image to add a banner image.
+5. After publishing the microsite, you cannot edit the Eligibility Criteria, Participation Type, or Registration Form Fields.
+6. You can publish your microsite on the HackerRank Community to attract candidates for your event.
+7. You can set up two targeted promotion slots and one general slot visible to all candidates on the HackerRank Community.
+8. You can define a target audience to display the promotion only to specific users.
+9. You can share your microsite on social channels such as LinkedIn, Facebook, and Google.
+10. You can publish your microsite on your company’s career site.
+11. You can feature your microsite in the HackerRank Community for additional reach.
+12. The registration experience depends on whether the event is set up as an individual or team-based event.
+13. You can view and search candidate or team information in the Candidates section of the respective event in Engage.
+14. You can apply filters across multiple attributes in the Candidates section.
+
+Here's a list of unique support phone numbers, emails, and specific rules extracted from the provided text:
+
+**Support Phone Numbers:**
+None
+
+**Support Emails:**
+1. engage-challenges@hackerrank.com (for challenge-related issues)
+2. (no other specific support email addresses were mentioned)
+
+**Specific Rules:**
+
+1. For individual events, candidates register by submitting their personal information through the microsite.
+2. For team-based events, one candidate registers as the team leader and provides the names and email addresses of team members.
+3. Team members receive invitation emails to confirm their registration.
+4. To set up an email sequence, log in to Engage, select the event, and go to the Emails tab.
+5. Review and update the content of Engagement Emails, as edits are pending.
+6. Note: You are required to review only the Engagement Emails.
+7. To publish the microsite, you must activate the engagement sequence.
+8. Once the microsite is published, you cannot change the participation type.
+9. To request changes, contact engage-challenges@hackerrank.com.
+10. To view event statistics, log in to Engage, select an event, and access the Overview dashboard.
+11. The dashboard provides visibility into marketing insights, candidate funnel data, candidate distribution by gender, country, and work experience, and event leaderboard.
+12. To access the Overview dashboard, log in to Engage and select an event.
+13. To view marketing insights, select an event and access the Overview dashboard.
+14. The dashboard displays views and visits across different channels to evaluate the return on investment (ROI) of your events.
+15. To view candidate funnel data, select an event and access the Overview dashboard.
+16. The dashboard displays registration and attempt level data to measure the overall conversion rate and success of your event.
+17. To view candidate distribution, select an event and access the Overview dashboard.
+18. The dashboard displays the distribution of candidates across different sources or mediums.
+19. To identify which source contributes most to your registration funnel, refer to the Views vs Registrations chart.
+20. To understand your marketing return on investment (RoI), refer to the Microsite views distribution by source chart.
+
+Here's a list of unique support phone numbers, emails, and specific rules extracted from the provided text:
+
+**Support Phone Numbers:**
+- None found in the provided text.
+
+**Support Emails:**
+- None found in the provided text.
+
+**Specific Rules:**
+
+1. **Early Outreach**: Promote your event as soon as the event date is set to build anticipation and engage potential candidates.
+2. **Persona Creation**: Consider demographics, years of experience, skills, location, and education when creating candidate personas.
+3. **Personalization**: Customize outreach approaches for different candidate types, and personalize messages wherever possible, especially for high-priority candidates.
+4. **Inclusive Marketing**: Prioritize inclusion in outreach materials by using thoughtful language, tone, and visuals, and avoid stereotypes and clichés.
+5. **Event Promotion**: Use suspenseful language to generate interest, and share branded content to encourage registration once the event website is ready.
+6. **Social Media**: Create event-specific social media pages and a unique hashtag, and use the hashtag across all platforms to generate buzz.
+7. **Newsletters**: Use newsletters to promote events by publishing full-page articles, including links to event details, and making the content engaging with trivia and infographics.
+8. **Careers Pages**: Optimize careers pages for search engines, include relevant keywords, and showcase company culture and event details.
+9. **Events**: Host webinars and fireside chats to help candidates get to know your company before the event.
+10. **Tracking Performance**: Regularly monitor key metrics such as email open rates, click-through rates, and conversion rates to measure the effectiveness of outreach efforts.
+11. **Download Challenge Reports**: Use the Download Challenge Reports option to download the CSV export of candidates once the Event ends, to verify the winner list across other criteria using the CSV report.
+12. **Scheduled Emails/Emails**: Use the Scheduled Emails/Emails capability to reach out to winners, and select relevant candidates or winners and then select Email to start drafting an email to all the winners.
+
+Here's a list of unique support phone numbers, emails, and specific rules extracted from the provided text:
+
+**Support Phone Numbers:**
+- None found in the provided text.
+
+**Support Emails:**
+- None found in the provided text.
+
+**Specific Rules:**
+
+1. **Delete a Test**: This feature allows users to delete a test.
+2. **Replace Leaked Question**: This feature allows users to replace a leaked question.
+3. **Manage Sections in Tests**: This feature allows users to manage sections in tests.
+4. **Delete a Test Submission**: This feature allows users to delete a test submission.
+5. **Export Tests Data**: This feature allows users to export tests data.
+6. **Create Test Variants**: This feature allows users to create test variants.
+7. **Modify Test Expiration Time**: This feature allows users to modify the test expiration time.
+8. **Manage Leaked Questions**: This feature allows users to manage leaked questions.
+9. **Manage Email Alerts for Leaked Questions**: This feature allows users to manage email alerts for leaked questions.
+10. **Test Labels**: This feature allows users to add labels to tests.
+11. **Extend Test Duration for Candidates**: This feature allows users to extend the test duration for candidates.
+12. **Secure Mode**: This feature allows users to run tests in secure mode.
+13. **Proctor Mode**: This feature allows users to run tests in proctor mode.
+14. **HackerRank Desktop App Mode**: This feature allows users to run tests in the HackerRank desktop app mode.
+15. **AI Plagiarism Detection**: This feature allows users to detect plagiarism using AI.
+16. **Impersonation Detection**: This feature allows users to detect impersonation.
+17. **Review Integrity Issues in Proctor Mode**: This feature allows users to review integrity issues in proctor mode.
+18. **Evaluate Integrity Signals for Flagged Candidates at Scale in Proctor Mode**: This feature allows users to evaluate integrity signals for flagged candidates at scale in proctor mode.
+19. **Best Practices for Running Group Assessments in Proctor Mode**: This feature provides best practices for running group assessments in proctor mode.
+20. **Best Practices for Running Group Assessments in HackerRank Desktop App Mode**: This feature provides best practices for running group assessments in the HackerRank desktop app mode.
+21. **View Candidates List for a Test**: This feature allows users to view a list of candidates for a test.
+22. **Test Insights**: This feature provides insights into test performance.
+23. **View Candidate Test Summary Report**: This feature allows users to view a summary report of a candidate's test performance.
+24. **Viewing a Candidate's Detailed Test Report**: This feature allows users to view a detailed report of a candidate's test performance.
+25. **Filtering and Sorting Candidate Test Reports**: This feature allows users to filter and sort candidate test reports.
+26. **Download Test Reports**: This feature allows users to download test reports.
+27. **Front-End, Back-End and Full-Stack Test Reports**: This feature provides test reports for front-end, back-end, and full-stack development.
+28. **Plagiarism Detection Using MOSS (Measure of Software Similarity)**: This feature allows users to detect plagiarism using MOSS.
+29. **What is Code Quality**: This feature provides information on code quality.
+30. **Errors in Test Reports for Coding Questions**: This feature provides information on errors in test reports for coding questions.
+31. **Advanced Evaluation**: This feature allows users to perform advanced evaluation of test performance.
+32. **Code Quality Evaluation**: This feature allows users to evaluate code quality.
+33. **Optimality**: This feature allows users to evaluate optimality.
+34. **AI Fluency Evaluation**: This feature allows users to evaluate AI fluency.
+35. **Candidate Benchmark**: This feature allows users to evaluate candidate performance against a benchmark.
+36. **Modify General Settings for Tests**: This feature allows users to modify general settings for tests.
+37. **Modify Question Settings for Tests**: This feature allows users to modify question settings for tests.
+38. **Modify Sections Settings for Tests**: This feature allows users to modify section settings for tests.
+39. **Modify Evaluation Settings for Tests**: This feature allows users to modify evaluation settings for tests.
+40. **Configure Onboarding Settings for Tests**: This feature allows users to configure onboarding settings for tests.
+41. **Configure Email Settings for Tests**: This feature allows users to configure email settings for tests.
+42. **Configure Test Invites Settings for Tests**: This feature allows users to configure test invite settings for tests.
+43. **Assess Candidates in Canadian French Language**: This feature allows users to assess candidates in the Canadian French language.
+44. **Hide Question Title**: This feature allows users to hide the question title.
+45. **Watermarking the Tests**: This feature allows users to watermark tests.
+46. **Manage Email Templates**: This feature allows users to manage email templates.
+47. **Editing an Email Template**: This feature allows users to edit an email template.
+48. **Using Shared Email Templates**: This feature allows users to use shared email templates.
+49. **Deleting an Email Template**: This feature allows users to delete an email template.
+50. **Invite Candidates to a Test**: This feature allows users to invite candidates to a test.
+51. **Send Bulk Email Invites**: This feature allows users to send bulk email invites.
+52. **Reinvite Candidates to a Test**: This feature allows users to reinvite candidates to a test.
+53. **Cancel a Test Invite**: This feature allows users to cancel a test invite.
+54. **Limitations With HackerRank Projects**: This feature provides information on limitations with HackerRank projects.
+

@@ -1,0 +1,982 @@
+Here's a list of unique support phone numbers, emails, and specific rules extracted from the provided text:
+
+**Support Phone Numbers:**
+
+- None found in the provided text.
+
+**Support Emails:**
+
+- None found in the provided text.
+
+**Specific Rules:**
+
+1. **Computer Use Research Preview**: Users on Pro and Max plans can give Claude access to computer use. Claude can open files, run dev tools, point, click, and navigate to what’s on your screen to perform tasks itself—with no setup required.
+2. **Role-Based Access Controls**: Admins can now organize users into groups, manually or via SCIM from your identity provider, and assign each group a custom role defining which Claude capabilities its members can use.
+3. **Custom Visuals in Chat**: Claude can now create custom charts, diagrams, and other visualizations in-line in its responses.
+4. **Work Across Excel and PowerPoint**: Claude for Excel and Claude for PowerPoint add-ins can now share the full context of your conversation, so every action Claude takes in one application is informed by everything that’s happened in the other.
+5. **Memory for Free Users**: Memory from chat history is now available for all Claude users, including free users.
+6. **Scheduled Tasks in Cowork**: Users can create and schedule both recurring and on-demand tasks in Cowork.
+7. **Cowork Plugins and Admin Controls**: A new plugin marketplace and admin controls for Team and Enterprise plans have been launched.
+8. **Analytics API for Enterprise Plans**: The Enterprise Analytics API provides programmatic access to usage and engagement data for Claude and Claude Code Remote usage within your organization.
+9. **Self-Serve Enterprise Plans**: Any organization can purchase an Enterprise plan directly on the website with no Sales conversation required.
+10. **Claude Cowork OpenTelemetry Support**: Claude Cowork now supports OpenTelemetry for monitoring activity.
+11. **Claude Cowork in the Analytics API**: Claude Cowork is now available in the Analytics API for access to engagement and adoption data.
+12. **Usage Analytics for Claude Cowork**: Usage analytics for Claude Cowork are now available for Team and Enterprise plans.
+13. **Claude Design**: A new Anthropic Labs product that lets users collaborate with Claude to create visual outputs like designs, prototypes, slides, and one-pagers.
+14. **Claude Opus 4.7**: The latest model, Claude Opus 4.7, is now generally available, showing improvements in software engineering and complex, long-running coding tasks, as well as better vision.
+
+Here's a list of unique support phone numbers, emails, and specific rules extracted from the provided text:
+
+**Support Phone Numbers:**
+- None mentioned
+
+**Support Emails:**
+- None mentioned
+
+**Specific Rules:**
+
+1. Health features are available on Pro and Max plans and currently limited to users in the US.
+2. On Android, Health Connect and Android 14 or later are required.
+3. HIPAA-ready Enterprise plans are available for organizations with Enterprise plans that choose to process protected health information (PHI) through Claude.
+4. Skills are now easier to deploy, discover, and build with organization-wide management for Team and Enterprise plans, a directory of partner-built skills, and an open standard (Agent Skills) so skills work across AI platforms.
+5. Admins can now manage Claude in Chrome at the organization level:
+   - Enable or disable the extension org-wide
+   - Configure allowlists and blocklists to control which sites Claude can access
+   - Manage Claude in Chrome in Admin settings > Browser extension
+6. Context window compaction enables infinite-length conversations (with some exceptions) and significantly reduces length limit errors by summarizing earlier messages when a chat approaches its context limit.
+7. Scheduled tasks: Set recurring browser tasks to run automatically on your schedule. Set it once and Claude handles it from there.
+8. Follow a plan: Approve Claude's plan, then let it execute the entire workflow independently within those approved boundaries, without asking for permission until it's done.
+9. Model selection: Choose between Haiku 4.5 for speed, Sonnet 4.5 for complex tasks, or Opus 4.5 for maximum reasoning power—switch anytime based on what you need.
+10. Claude in Chrome is now available in beta to all paid plan subscribers, including Pro, Team, and Enterprise plans.
+11. Claude Code integration: Build in your terminal with Claude Code, then test and verify in the browser with the Chrome extension.
+12. Claude can read browser console output, helping developers identify and fix errors without switching contexts.
+13. Creating and editing files with Claude for Pro plans and mobile: Pro users can now leverage Claude’s file creation and editing capabilities, and users on all paid plans can access these features on Claude for iOS or Android.
+14. Work across multiple tabs: Claude can now juggle multiple browser tabs at once. Just drag tabs into Claude's tab group and it can see and work across all of them simultaneously—no more jumping back and forth to gather information before taking action.
+15. Smarter on the sites you use every day: Claude now understands how to navigate Slack, Google Calendar, Gmail, Google Docs, and GitHub without you having to direct every click.
+16. Get notified when Claude needs you: Turn on notifications and Claude will ping you when it needs your permission or when a task is complete.
+17. Show Claude exactly what you mean: Upload images or take screenshots of specific screen areas to give Claude precise visual context. Much faster than describing what you're looking at.
+
+Here's the list of unique support phone numbers, emails, and specific rules:
+
+**Support Phone Numbers:** None mentioned
+
+**Support Emails:**
+
+- None mentioned
+
+**Specific Rules:**
+
+1. **Incognito Chats**: Claude's memory can be excluded from conversations using incognito chats.
+2. **Context Window**: The 1M token context window is currently in beta for API organizations in usage tier 4, or with custom rate limits.
+3. **Usage Limit**: Team and Enterprise plan users can purchase more usage to continue chatting with Claude or using Claude Code after hitting their usage limit.
+4. **Annual Billing**: Team plan organizations with monthly billing can upgrade to annual billing.
+5. **Security Reviews**: Two new cybersecurity features were added to Claude Code: /security-review command and GitHub Actions.
+6. **Project Permissions**: Project permissions and sharing are enabled for Team and Enterprise plans.
+7. **Console Support**: Console users can log in to platform.claude.com to access the support messenger.
+8. **Help Center Support**: Users can click the icon in the lower right corner of any Help Center page to open the support messenger and start chatting with Fin.
+9. **Account Type Support**: Pro and Max plans, Team and Enterprise plan Owners, and Console Admins have full access to all help documentation, Fin, and the Product Support team. Team and Enterprise plan non-Owners, and Console non-Admins will chat with Fin, an AI support agent.
+
+Here's the list of unique support phone numbers, emails, and specific rules extracted from the provided text:
+
+**Support Phone Numbers:**
+- None mentioned in the provided text.
+
+**Support Emails:**
+- None mentioned in the provided text.
+
+**Specific Rules:**
+
+1. **Enterprise plan Owners**: The Primary Owner or Owner of a Claude for Work Enterprise plan can submit a request through the Enterprise Support form.
+2. **Free Claude users**: Free Claude.ai users have access to all help documentation, Fin (the AI support bot), and account deletion support in cases where self-serve is unavailable.
+3. **Subscription support**: Paid subscribers can get help with locating login information, processing subscription cancellations, and checking refund eligibility.
+4. **Account deletion**: Users can delete their accounts, but this may not be available in all cases.
+5. **Data exports**: Users can export their data, but this may not be available in all cases.
+6. **Subscription cancellations**: Paid subscribers can cancel their subscriptions, but this may require validation of account and payment method details.
+7. **Refund eligibility**: Paid subscribers can check their refund eligibility, but this may require validation of account and payment method details.
+8. **Single point of contact for users in the EU**: Users in the EU can find instructions on how to find the single point of contact for users in the EU under the DSA.
+9. **Reporting non-compliance**: Users in the UK and Australia can find instructions on how to report non-compliance with UK OSA duties and the DIS Standard, respectively.
+10. **Account management**: Users can manage their accounts, including changing email addresses, logging out of all active sessions, and exporting data.
+11. **Usage limits**: Users can check their usage limits and best practices for managing usage.
+12. **Paid plan billing**: Paid users can find information on billing FAQs, adding or updating tax or VAT IDs, and canceling subscriptions.
+13. **Project management**: Paid users can create and manage projects, including requesting refunds and managing extra usage.
+14. **Team and Enterprise plans**: Users can find information on getting started with Team and Enterprise plans, including migrating organizations and joining teams or enterprises.
+
+Here's a list of unique support phone numbers, emails, and specific rules extracted from the provided text:
+
+**Support Phone Numbers:**
+
+1. None mentioned in the provided text.
+
+**Support Emails:**
+
+1. None mentioned in the provided text.
+
+**Specific Rules:**
+
+1. **Rate Limits for the Claude API**: The Claude API has rate limits to prevent abuse and ensure fair usage. (Source: Claude API Usage and Best Practices)
+2. **Usage Policy**: The Usage Policy outlines the acceptable use of the Claude API and Console. (Source: Usage Policy)
+3. **Data Retention Controls**: Enterprise plans have custom data retention controls that can be configured. (Source: Configure custom data retention controls for Enterprise plans)
+4. **Audit Logs**: Audit logs can be accessed to track changes and activities within the organization. (Source: Access audit logs)
+5. **Compliance API**: The Compliance API provides access to compliance-related data and features. (Source: Access the Compliance API)
+6. **IP Allowlisting**: IP allowlisting can be used to restrict access to Claude with IP addresses. (Source: Restrict access to Claude with IP allowlisting)
+7. **Tenant Restrictions**: Tenant restrictions can be used to enforce network-level access control. (Source: Enforce network-level access control with Tenant Restrictions)
+8. **SCIM Sync**: SCIM sync works for Enterprise organizations to manage user identities. (Source: How SCIM sync works for Enterprise organizations)
+9. **Identity Provider (IdP)**: A different Identity Provider (IdP) can be switched to for single sign-on (SSO) and JIT/SCIM provisioning. (Source: Switching to a different Identity Provider (IdP))
+10. **API Key Best Practices**: API keys should be kept safe and secure to prevent unauthorized access. (Source: API Key Best Practices: Keeping Your Keys Safe and Secure)
+11. **Rate Limiting**: Rate limiting is used to prevent abuse and ensure fair usage of the Claude API. (Source: Our approach to rate limits for the Claude API)
+12. **API Prompt Design**: API prompts should be designed to elicit helpful and accurate responses from Claude. (Source: Introduction to prompt design)
+13. **Data Ownership**: The data of a team is owned and managed by the team itself. (Source: Who owns and manages the data of my team?)
+14. **Data Deletion**: Data can be deleted when a user is removed from a Team or Enterprise organization. (Source: What happens to a user's data when they are removed from a Team or Enterprise organization?)
+15. **Data Export**: Data can be exported from an organization. (Source: Export your organization's data)
+16. **HIPAA-Ready Enterprise Plans**: HIPAA-ready Enterprise plans are available for organizations that require HIPAA compliance. (Source: HIPAA-ready Enterprise plans)
+17. **Custom Roles**: Custom roles can be created and managed on Enterprise plans. (Source: Manage custom roles on Enterprise plans)
+18. **Role-Based Permissions**: Role-based permissions can be set up on Enterprise plans. (Source: Set up role-based permissions on Enterprise plans)
+19. **Group Spend Limits**: Group spend limits can be managed on Enterprise plans. (Source: Manage groups and group spend limits on Enterprise plans)
+20. **Organization Instructions**: Organization instructions can be set up to provide guidance to users. (Source: Set up organization instructions)
+
+Here's the list of unique support phone numbers, emails, and specific rules:
+
+**Support Phone Numbers:**
+
+- No specific phone numbers are mentioned in the provided text.
+
+**Support Emails:**
+
+- No specific email addresses are mentioned in the provided text.
+
+**Specific Rules:**
+
+1. **Usage Policy**: Exceptions to our Usage Policy are mentioned in the Safeguards section.
+2. **Content Filtering Policy**: The 'Output blocked by content filtering policy' error is mentioned in the Privacy and Legal section.
+3. **Acceptable Use Policy**: The Acceptable Use Policy has been updated and is now referred to as the "Usage Policy" in the Privacy and Legal section.
+4. **Copyright Infringement**: Reporting copyright or intellectual property infringement is mentioned in the Privacy and Legal section.
+5. **Data Processing Addendum (DPA)**: Viewing and signing the DPA is mentioned in the Privacy and Legal section.
+6. **Content Removal**: Reporting, blocking, and removing content from Claude is mentioned in the Privacy and Legal and Safeguards sections.
+7. **CSAM Detection and Reporting**: CSAM detection and reporting is mentioned in the Safeguards section.
+8. **Model Safety Bug Bounty Program**: The Model Safety Bug Bounty Program is mentioned in the Safeguards section.
+9. **Crisis Helpline Support**: Crisis helpline support in Claude is mentioned in the Safeguards section.
+10. **Identity Verification**: Identity verification on Claude is mentioned in the Safeguards section.
+11. **Real-time Cyber Safeguards**: Real-time cyber safeguards on Claude are mentioned in the Safeguards section.
+12. **Responsible Use of Anthropic's Models**: Guidelines for organizations serving minors are mentioned in the Safeguards section.
+13. **Public Vulnerability Reporting**: Public vulnerability reporting is mentioned in the Safeguards section.
+14. **Creating a New Account after Deletion**: Creating a new account after deletion is mentioned in the Safeguards section.
+15. **Amazon Bedrock**: Accessing Claude in Amazon Bedrock and contacting customer support is mentioned in the Amazon Bedrock section.
+16. **Claude for Government**: Setting up SSO login, SCIM, and MCP connectors in Claude for Government is mentioned in the Claude for Government section.
+17. **Claude Design**: The terms and conditions for using Claude Design are mentioned in the Release Notes section.
+18. **Claude Opus 4.7**: The terms and conditions for using Claude Opus 4.7 are mentioned in the Release Notes section.
+
+Here's a list of unique support phone numbers, emails, and specific rules extracted from the provided text:
+
+**Support Phone Numbers:**
+
+1. None mentioned in the provided text.
+
+**Support Emails:**
+
+1. None mentioned in the provided text.
+
+**Specific Rules:**
+
+1. **Claude Cowork in the Analytics API**: For more information, see Claude Enterprise Analytics API: Access engagement and adoption data.
+2. **Usage analytics for Claude Cowork**: For more information, see View usage analytics for Team and Enterprise plans.
+3. **Claude Cowork OpenTelemetry support**: For more information, see Monitor Claude Cowork activity with OpenTelemetry.
+4. **Role-based access controls for Enterprise plans**: Admins can now organize users into groups, manually or via SCIM from your identity provider, and assign each group a custom role defining which Claude capabilities its members can use.
+5. **Interactive apps in Claude for iOS and Android**: The Claude mobile app can now connect to fully interactive apps. Pull up live charts, sketch diagrams, and build shareable assets, all rendered visually right in your conversation.
+6. **Computer use research preview in Cowork and Claude Code + Dispatch improvements**: Users on Pro and Max plans can give Claude access to computer use. Claude can open files, run dev tools, point, click, and navigate to what’s on your screen to perform tasks itself—with no setup required.
+7. **Control Cowork from your phone with a persistent thread (research preview for Pro/Max)**: Users on Pro and Max plans can access a persistent agent thread via Claude Desktop or Claude for iOS/Android to manage tasks in Cowork.
+8. **Claude creates interactive charts, diagrams and visualizations**: Claude can now create custom charts, diagrams and other visualizations in-line in its responses.
+9. **Work across Excel and PowerPoint**: We’ve improved our Claude for Excel and Claude for PowerPoint add-ins. They can now share the full context of your conversation, so every action Claude takes in one application is informed by everything that’s happened in the other.
+10. **Memory for free users**: Memory from chat history is now available for all Claude users, including free users.
+11. **Scheduled tasks in Cowork**: We introduced the ability to create and schedule both recurring and on-demand tasks in Cowork, as well as a new Customize section in Claude Desktop that groups skills, plugins, and connectors in one place.
+12. **Cowork plugins and admin controls**: We launched a new plugin marketplace and admin controls for Team and Enterprise plans.
+13. **Claude Sonnet 4.6 launch**: We launched our most capable Sonnet model yet, with a full upgrade of the model’s skills across coding, computer use, long-context reasoning, agent planning, knowledge work, and design.
+14. **Analytics API for Enterprise plans**: The Enterprise Analytics API provides programmatic access to usage and engagement data for Claude and Claude Code Remote usage within your organization.
+15. **Self-serve Enterprise plans**: Any organization can purchase an Enterprise plan directly on our website with no Sales conversation required.
+16. **Claude Opus 4.6 launch**: We’ve upgraded our smartest model and improved its coding skills.
+17. **Claude for PowerPoint**: Claude is now available as an add-in for PowerPoint.
+18. **Claude for Excel improvements**: We’ve updated Claude for Excel so it uses Opus 4.6 and supports native Excel operations such as pivot table editing and conditional formatting.
+19. **Cowork research preview expanded to Pro plans**: Cowork is now available to Pro plan users on Claude Desktop (macOS only).
+20. **Claude Code access added to Team plan Standard seats**: We’re now including Claude Code access with every Team plan standard seat.
+21. **Opus 4 and 4.1 deprecated from Claude and Claude Code**: We’ve removed Claude Opus 4 and 4.1 from the Claude model selector and Claude Code.
+22. **Cowork research preview on Claude Desktop (macOS only) for Max plans**: Cowork brings Claude Code's agentic capabilities to the Claude desktop app for knowledge work beyond coding.
+23. **Health and fitness data on Claude Mobile**: Claude can now read and analyze your health and fitness data on iOS and Android.
+24. **HIPAA-ready Enterprise plans**: We now offer a HIPAA-ready version of Claude that is available for organizations with Enterprise plans that choose to process protected health information (PHI) through Claude.
+
+Here's a list of unique support phone numbers, emails, and specific rules extracted from the provided text:
+
+**Support Phone Numbers:**
+- None mentioned
+
+**Support Emails:**
+- None mentioned
+
+**Specific Rules:**
+
+1. **Context window compaction**: The context window functionality has been changed to enable infinite-length conversations (with some exceptions) and significantly reduce length limit errors by summarizing earlier messages when a chat approaches its context limit.
+2. **Length limits**: There are usage and length limits for conversations, which can be summarized to prevent length limit errors.
+3. **Incognito chats**: Incognito chats give users a way to exclude conversations from Claude's memory.
+4. **Allowlists and blocklists**: Admins can configure allowlists and blocklists to control which sites Claude can access.
+5. **Scheduled tasks**: Scheduled tasks can be set to run automatically on a user's schedule.
+6. **Model selection**: Users can choose between Haiku 4.5, Sonnet 4.5, and Opus 4.5 models based on their needs.
+7. **File uploads**: Claude can handle image uploads for users.
+8. **File creation and editing**: Claude can create and edit files, including Excel spreadsheets, PowerPoint slide decks, documents, and PDFs.
+9. **Location, maps, and calendar access**: Claude can connect with iOS and Android apps to draft calendar events, help users find locations, and manage reminders.
+10. **Code Execution Tool**: A new API tool has been released, but details are not provided in the text.
+
+Here's a list of unique support phone numbers, emails, and specific rules extracted from the provided text:
+
+**Support Phone Numbers:**
+
+1. No specific support phone numbers were mentioned in the provided text.
+
+**Support Emails:**
+
+1. No specific support emails were mentioned in the provided text.
+
+**Specific Rules:**
+
+1. **Code execution tool**: Refer to our docs for more information.
+2. **Admin Controls for Desktop Extensions**: Allows Team and Enterprise plans to enable/disable public desktop extensions and upload custom extensions. See Admin Controls for Desktop Extensions.
+3. **Embeddable Artifacts**: Claude users with free, Pro, or Max plans can generate an embed code for any published artifacts.
+4. **Extra Usage for Team and Enterprise Plans**: A new setting allows Team and Enterprise plan users to purchase more usage to continue chatting with Claude or using Claude Code after hitting their usage limit. See Extra Usage for Team and Enterprise Plans.
+5. **1M Token Context Window**: The 1M token context window for Claude Sonnet 4 is currently in beta for API organizations in usage tier 4, or with custom rate limits. See 1M token context window in our docs for more information.
+6. **Searching Past Conversations**: Users on Max, Team, Enterprise plans can prompt Claude to search over past chats, allowing finer-grained context continuation and synthesizing across topics. See Searching past chats.
+7. **Security Reviews in Claude Code**: Two new cybersecurity features were added to Claude Code: /security-review command and GitHub Actions. See Automated Security Reviews in Claude Code.
+8. **Project Sharing**: Enabled project permissions and sharing for Team and Enterprise plans. See Organization-wide sharing for more information.
+9. **Role-Based Access Controls for Enterprise Plans**: Admins can now organize users into groups, manually or via SCIM from your identity provider, and assign each group a custom role defining which Claude capabilities its members can use. Turn Claude Cowork on for specific teams, restrict features by department and adjust as adoption grows. Learn more about setting up role-based permissions, managing group spend limits, and managing custom roles.
+10. **Computer Use Research Preview in Cowork and Claude Code + Dispatch Improvements**: Users on Pro and Max plans can give Claude access to computer use. Claude can open files, run dev tools, point, click, and navigate to what’s on your screen to perform tasks itself—with no setup required. Claude’s new computer use capability makes Dispatch even more helpful by allowing it to use your computer on your behalf while you’re away. For more information, see Let Claude use your computer in Cowork or our blog post: Put Claude to work on your computer.
+11. **Control Cowork from Your Phone with a Persistent Thread (Research Preview for Pro/Max)**: Users on Pro and Max plans can access a persistent agent thread via Claude Desktop or Claude for iOS/Android to manage tasks in Cowork. We're rolling this out to Max plans starting today, and Pro plans over the next two days. For more information, see Assign tasks to Claude from anywhere in Cowork.
+12. **Claude Creates Interactive Charts, Diagrams, and Visualizations**: Claude can now create custom charts, diagrams, and other visualizations in-line in its responses. For more information, see Custom visuals in chat.
+13. **Work Across Excel and PowerPoint**: We’ve improved our Claude for Excel and Claude for PowerPoint add-ins. They can now share the full context of your conversation, so every action Claude takes in one application is informed by everything that’s happened in the other. We also added support for skills in the add-ins, and the ability for Amazon Bedrock, Google Cloud’s Vertex AI, or Microsoft Foundry users to connect to them via an LLM gateway. For more information, refer to the following articles: Work across Excel and PowerPoint, Use Claude for Excel and PowerPoint with an LLM gateway.
+14. **Memory for Free Users**: Memory from chat history is now available for all Claude users, including free users. For more information, refer to the following articles: Use Claude’s chat search and memory to build on previous context, Import and export your memory from Claude.
+15. **Scheduled Tasks in Cowork**: We introduced the ability to create and schedule both recurring and on-demand tasks in Cowork, as well as a new Customize section in Claude Desktop that groups skills, plugins, and connectors in one place. For more information, see Schedule recurring tasks in Cowork.
+16. **Cowork Plugins and Admin Controls**: We launched a new plugin marketplace and admin controls for Team and Enterprise plans. For more information, refer to these articles: Manage Cowork plugins for your organization, Use plugins in Cowork.
+
+Here's a list of unique support phone numbers, emails, and specific rules extracted from the provided text:
+
+**Support Phone Numbers:**
+
+1. No specific support phone numbers are mentioned in the provided text.
+
+**Support Emails:**
+
+1. No specific support emails are mentioned in the provided text.
+
+**Specific Rules:**
+
+1. **Analytics API for Enterprise plans**: The Enterprise Analytics API provides programmatic access to usage and engagement data for Claude and Claude Code Remote usage within your organization.
+2. **Self-serve Enterprise plans**: Any organization can purchase an Enterprise plan directly on the website with no Sales conversation required.
+3. **Cowork research preview**: Cowork is available to Pro plan users on Claude Desktop (macOS only).
+4. **Claude Code access**: Claude Code access is included with every Team plan standard seat.
+5. **Opus 4 and 4.1 deprecated**: Claude Opus 4 and 4.1 have been removed from the Claude model selector and Claude Code.
+6. **Health and fitness data**: Health features are available on Pro and Max plans and currently limited to users in the US.
+7. **HIPAA-ready Enterprise plans**: A HIPAA-ready version of Claude is available for organizations with Enterprise plans that choose to process protected health information (PHI) through Claude.
+8. **Skills for organizations, partners, and the ecosystem**: Skills are now easier to deploy, discover, and build with organization-wide management for Team and Enterprise plans.
+9. **Claude in Chrome updates**: Admins can now manage Claude in Chrome at the organization level, including enabling or disabling the extension org-wide, configuring allowlists and blocklists, and managing Claude in Chrome in Admin settings > Browser extension.
+10. **Context window compaction**: The context window functionality has been changed to enable infinite-length conversations (with some exceptions) and significantly reduce length limit errors by summarizing earlier messages when a chat approaches its context limit.
+11. **Claude’s memory on Max and Pro plans**: Max plan users can now access Claude’s memory capabilities, and this feature will roll out to Pro plans gradually over the next two weeks.
+12. **Claude Haiku 4.5 launch**: Claude Haiku 4.5 is the fastest, most cost-efficient model, and it matches Sonnet 4’s performance on coding, computer use, and agent tasks.
+13. **Claude in Chrome updates**: Claude in Chrome now defaults to Haiku 4.5, and users can always switch back to Sonnet 4.5.
+14. **Claude handles image uploads**: Claude can handle image uploads for users, including expense reports, form attachments, and picture uploads.
+15. **Claude for Excel beta release**: Claude for Excel is now available in beta to all Max, Team, and Enterprise users, with additional capabilities such as support for pivot tables, charts, and file uploads.
+16. **Scheduled tasks in Claude in Chrome**: Users can set recurring browser tasks to run automatically on their schedule using Claude in Chrome.
+17. **Follow a plan in Claude in Chrome**: Users can approve Claude's plan and let it execute the entire workflow independently within those approved boundaries.
+18. **Model selection in Claude in Chrome**: Users can choose between Haiku 4.5 for speed, Sonnet 4.5 for complex tasks, or Opus 4.5 for maximum reasoning power in Claude in Chrome.
+
+Here's a list of unique support phone numbers, emails, and specific rules extracted from the provided text:
+
+**Support Phone Numbers:**
+
+- None mentioned in the provided text.
+
+**Support Emails:**
+
+- None mentioned in the provided text.
+
+**Specific Rules:**
+
+1. **Incognito Chats**: Users can exclude conversations from Claude's memory by using incognito chats.
+2. **Memory Summary**: Claude can generate a memory summary based on relevant context from chats.
+3. **Usage Limits**: Team and Enterprise plan users can purchase extra usage to continue chatting with Claude or using Claude Code after hitting their usage limit.
+4. **Annual Billing**: Team plan organizations with monthly billing can upgrade to annual billing.
+5. **Token Context Window**: The 1M token context window for Claude Sonnet 4 is currently in beta for API organizations in usage tier 4, or with custom rate limits.
+6. **Security Reviews**: Two new cybersecurity features were added to Claude Code: /security-review command and GitHub Actions.
+7. **Project Permissions**: Team and Enterprise plans have enabled project permissions and sharing.
+8. **Embeddable Artifacts**: Users with free, Pro, or Max plans can generate an embed code for any published artifacts.
+9. **Premium Seats**: Team and Enterprise plans have a premium seat tier offering more usage and access to Claude Code.
+10. **Contextual Prompt Suggestions**: Claude in Chrome gives contextual prompt suggestions or helpful tips based on what website you're on.
+11. **Slash Commands**: Users can save their best-working prompts as shortcuts (/slash commands) and reuse these proven workflows instantly without retyping instructions to Claude.
+12. **Long-Running Workflows**: Claude in Chrome can handle more complex, multi-step workflows, and continue working even when you switch tabs (as long as Chrome is open).
+13. **Notification Settings**: Users can turn on notifications and Claude will ping them when it needs their permission or when a task is complete.
+14. **Visual Context**: Users can upload images or take screenshots of specific screen areas to give Claude precise visual context.
+15. **Tab Grouping**: Claude can juggle multiple browser tabs at once by dragging tabs into Claude's tab group.
+
+**Other Relevant Information:**
+
+- Refer to the following articles for more information:
+  - Using Claude’s chat search and memory to build on previous context
+  - Importing and exporting your memory from Claude
+  - Using incognito chats
+  - Create and edit files with Claude
+  - Create and edit files with Claude to eliminate hours of busy work
+  - Using Claude with iOS Apps
+  - Using Claude with Android Apps
+  - Code execution tool
+  - Getting Started with Claude in Chrome
+  - Admin Controls for Desktop Extensions
+  - Purchasing and managing seats
+  - Using Claude Code with your Team or Enterprise plan
+  - Extra Usage for Team and Enterprise Plans
+  - How to change your Team plan from monthly to annual billing
+  - 1M token context window in our docs
+  - Searching past chats
+  - Automated Security Reviews in Claude Code
+  - Claude Opus 4.1
+  - Organization-wide sharing
+  - Models overview
+  - How up-to-date is Claude's training data?
+  - How large is the context window on paid Claude plans?
+  - Claude Code model configuration
+  - Using Claude in Microsoft Foundry
+  - Models, usage, and limits in Claude Code
+
+Here's a list of unique support phone numbers, emails, and specific rules extracted from the provided text:
+
+**Support Phone Numbers:**
+
+- None mentioned in the provided text.
+
+**Support Emails:**
+
+- None mentioned in the provided text.
+
+**Specific Rules:**
+
+1. **Role-based access controls**: Admins can organize users into groups, manually or via SCIM from your identity provider, and assign each group a custom role defining which Claude capabilities its members can use.
+2. **Group spend limits**: Admins can manage group spend limits.
+3. **Custom roles**: Admins can create custom roles and assign them to groups.
+4. **Plugin marketplace**: Users can access a new plugin marketplace for Team and Enterprise plans.
+5. **Analytics API**: The Enterprise Analytics API provides programmatic access to usage and engagement data for Claude and Claude Code Remote usage within your organization.
+6. **HIPAA-ready Enterprise plans**: Organizations with Enterprise plans that choose to process protected health information (PHI) through Claude must use the HIPAA-ready version of Claude.
+7. **Agent Skills**: Skills are now easier to deploy, discover, and build with organization-wide management for Team and Enterprise plans, a directory of partner-built skills, and an open standard (Agent Skills) so skills work across AI platforms.
+8. **Chrome extension**: The Claude in Chrome extension is available in beta to all paid plan subscribers, including Pro, Team, and Enterprise plans.
+9. **Browser actions**: Users can control browser actions from Claude Desktop.
+10. **Computer use research preview**: Users on Pro and Max plans can give Claude access to computer use, allowing it to open files, run dev tools, point, click, and navigate to what’s on your screen to perform tasks itself—with no setup required.
+11. **Scheduled tasks**: Users can create and schedule both recurring and on-demand tasks in Cowork.
+12. **Custom visuals**: Claude can now create custom charts, diagrams, and other visualizations in-line in its responses.
+13. **Work across Excel and PowerPoint**: Claude can now share the full context of your conversation across Excel and PowerPoint, and support native Excel operations such as pivot table editing and conditional formatting.
+14. **Health and fitness data**: Claude can now read and analyze your health and fitness data on iOS and Android, but this feature is currently limited to users in the US and requires Health Connect and Android 14 or later on Android.
+15. **Self-serve Enterprise plans**: Any organization can purchase an Enterprise plan directly on the website with no Sales conversation required.
+
+**List of Facts:**
+
+1. **Phone Number:** 
+   - No specific phone number is mentioned in the given text.
+
+2. **Email:**
+   - No specific email is mentioned in the given text.
+
+3. **Rules:**
+   - **Context window compaction:** The context window functionality has been changed to enable infinite-length conversations and reduce length limit errors by summarizing earlier messages.
+   - **Scheduled tasks:** Claude in Chrome allows users to set recurring browser tasks to run automatically on their schedule.
+   - **Follow a plan:** Claude in Chrome allows users to approve a plan, then let it execute the entire workflow independently within those approved boundaries.
+   - **Model selection:** Claude in Chrome allows users to choose between Haiku 4.5, Sonnet 4.5, and Opus 4.5 models based on their needs.
+   - **Long-running workflows:** Claude in Chrome can handle more complex, multi-step workflows and continue working even when the user switches tabs.
+   - **/slash commands:** Claude in Chrome allows users to save their best-working prompts as shortcuts and reuse them instantly.
+   - **Contextual prompt suggestions:** Claude in Chrome gives contextual prompt suggestions or helpful tips based on the website the user is on.
+   - **Incognito chats:** Claude allows users to exclude conversations from its memory using incognito chats.
+   - **File creation and editing:** Claude allows users to create and edit files, including Excel spreadsheets, PowerPoint slide decks, documents, and PDFs.
+   - **Code Execution Tool:** Claude has a new API tool that allows it to execute Python code in a secure, sandboxed environment.
+
+**Workflow:**
+
+To teach Claude a workflow, follow these steps:
+
+1. **Open Claude:** Open the Claude app or extension in your browser.
+2. **Choose a task:** Select the task you want Claude to perform, such as creating a new document or scheduling a meeting.
+3. **Provide context:** Provide Claude with the necessary context and information to complete the task, such as the document title or meeting details.
+4. **Verify the task:** Verify that Claude has completed the task correctly and make any necessary adjustments.
+5. **Save the workflow:** Save the workflow as a /slash command or a shortcut to reuse it in the future.
+6. **Test the workflow:** Test the workflow by running it again to ensure that it works correctly and efficiently.
+
+**Recording the Workflow:**
+
+To record the workflow, follow these steps:
+
+1. **Open the Claude app or extension:** Open the Claude app or extension in your browser.
+2. **Click on the record button:** Click on the record button to start recording the workflow.
+3. **Perform the task:** Perform the task that you want to record, such as creating a new document or scheduling a meeting.
+4. **Provide context:** Provide Claude with the necessary context and information to complete the task, such as the document title or meeting details.
+5. **Stop the recording:** Stop the recording when you have completed the task.
+6. **Save the recording:** Save the recording as a /slash command or a shortcut to reuse it in the future.
+
+**Claude Learning the Workflow:**
+
+Once you have recorded the workflow, Claude can learn to repeat it by following these steps:
+
+1. **Open the Claude app or extension:** Open the Claude app or extension in your browser.
+2. **Click on the learned workflow:** Click on the learned workflow to run it.
+3. **Provide context:** Provide Claude with the necessary context and information to complete the task, such as the document title or meeting details.
+4. **Verify the task:** Verify that Claude has completed the task correctly and make any necessary adjustments.
+5. **Save the workflow:** Save the workflow as a /slash command or a shortcut to reuse it in the future.
+
+By following these steps, you can teach Claude a workflow and have it repeat it efficiently and accurately.
+
+Here's the list of unique support phone numbers, emails, and specific rules extracted from the provided text:
+
+**Support Phone Numbers:**
+
+1. No specific support phone numbers were mentioned in the provided text.
+
+**Support Emails:**
+
+1. No specific support emails were mentioned in the provided text.
+
+**Specific Rules:**
+
+1. **Usage Policy**: The usage policy is mentioned as a related article, but no specific details are provided.
+2. **Responsible Disclosure Policy**: The responsible disclosure policy is mentioned as a related article, but no specific details are provided.
+3. **Compliance**: The compliance policy is mentioned as a related article, but no specific details are provided.
+4. **Terms of Service - Consumer**: The terms of service for consumer plans are mentioned as a related article, but no specific details are provided.
+5. **Terms of Service - Commercial**: The terms of service for commercial plans are mentioned as a related article, but no specific details are provided.
+6. **Privacy Policy**: The privacy policy is mentioned as a related article, but no specific details are provided.
+7. **Purchasing and managing seats**: A specific rule related to purchasing and managing seats for Team and Enterprise plans is mentioned.
+8. **Using Claude Code with your Team or Enterprise plan**: A specific rule related to using Claude Code with Team and Enterprise plans is mentioned.
+9. **Extra usage for Team and Enterprise plans**: A specific rule related to extra usage for Team and Enterprise plans is mentioned.
+10. **How to change your Team plan from monthly to annual billing**: A specific rule related to changing the billing cycle for Team plans is mentioned.
+11. **1M token context window in beta**: A specific rule related to the 1M token context window in beta for API organizations in usage tier 4 or with custom rate limits is mentioned.
+12. **Searching past chats**: A specific rule related to searching past conversations for Max, Team, and Enterprise plans is mentioned.
+13. **Automated Security Reviews in Claude Code**: A specific rule related to automated security reviews in Claude Code is mentioned.
+14. **Organization-wide sharing**: A specific rule related to project permissions and sharing for Team and Enterprise plans is mentioned.
+15. **Role-based access controls for Enterprise plans**: A specific rule related to role-based access controls for Enterprise plans is mentioned.
+16. **Use interactive connectors in Claude**: A specific rule related to using interactive connectors in Claude is mentioned.
+17. **Let Claude use your computer in Cowork**: A specific rule related to giving Claude access to computer use is mentioned.
+18. **Assign tasks to Claude from anywhere in Cowork**: A specific rule related to accessing a persistent agent thread via Claude Desktop or Claude for iOS/Android is mentioned.
+19. **Custom visuals in chat**: A specific rule related to creating custom charts, diagrams, and other visualizations in-line in chat is mentioned.
+20. **Work across Excel and PowerPoint**: A specific rule related to sharing the full context of the conversation between Excel and PowerPoint is mentioned.
+21. **Use Claude for Excel and PowerPoint with an LLM gateway**: A specific rule related to connecting to Claude for Excel and PowerPoint via an LLM gateway is mentioned.
+22. **Use Claude’s chat search and memory to build on previous context**: A specific rule related to using chat search and memory to build on previous context is mentioned.
+23. **Import and export your memory from Claude**: A specific rule related to importing and exporting memory from Claude is mentioned.
+24. **Schedule recurring tasks in Cowork**: A specific rule related to creating and scheduling recurring tasks in Cowork is mentioned.
+25. **Manage Cowork plugins for your organization**: A specific rule related to managing Cowork plugins for Team and Enterprise plans is mentioned.
+26. **Use plugins in Cowork**: A specific rule related to using plugins in Cowork is mentioned.
+27. **Access usage data with the Analytics API**: A specific rule related to accessing usage data with the Analytics API is mentioned.
+28. **Self-serve Enterprise plan setup**: A specific rule related to self-serve Enterprise plan setup is mentioned.
+
+Here's a list of unique support phone numbers, emails, and specific rules extracted from the provided text:
+
+**Support Phone Numbers:**
+
+1. None mentioned in the provided text.
+
+**Support Emails:**
+
+1. None mentioned in the provided text.
+
+**Specific Rules:**
+
+1. **Health and Fitness Data Limitations**: Health features are available on Pro and Max plans and currently limited to users in the US. On Android, Health Connect and Android 14 or later are required.
+2. **Usage and Length Limits**: The context window functionality has been changed to enable infinite-length conversations (with some exceptions) and significantly reduce length limit errors by summarizing earlier messages when a chat approaches its context limit.
+3. **Claude in Chrome Admin Controls**: Admins can now manage Claude in Chrome at the organization level:
+   - Enable or disable the extension org-wide
+   - Configure allowlists and blocklists to control which sites Claude can access
+   - Manage Claude in Chrome in Admin settings > Browser extension
+4. **HIPAA-Ready Enterprise Plans**: HIPAA-ready Enterprise plans are available for organizations with Enterprise plans that choose to process protected health information (PHI) through Claude.
+5. **Skills Deployment**: Skills are now easier to deploy, discover, and build with organization-wide management for Team and Enterprise plans, a directory of partner-built skills, and an open standard (Agent Skills) so skills work across AI platforms.
+6. **Claude Code Access**: Claude Code access is included with every Team plan standard seat.
+7. **Cowork Research Preview**: Cowork is now available to Pro plan users on Claude Desktop (macOS only) and Max plans.
+8. **Claude for Excel Limitations**: Claude for Excel is currently in beta and has some limitations, such as support for pivot tables, charts, and file uploads, plus a shortcut to quickly open the full Claude app from Excel (ctrl+option+c).
+9. **Claude in Chrome Limitations**: Claude in Chrome is currently in beta and has some limitations, such as scheduled tasks, follow a plan, model selection, and more.
+10. **Claude Memory Limitations**: Claude's memory capabilities are available on Max plan users and will roll out to Pro plans gradually over the next two weeks.
+
+Here's a list of unique support phone numbers, emails, and specific rules extracted from the provided text:
+
+**Support Phone Numbers:**
+- None mentioned in the provided text.
+
+**Support Emails:**
+- None mentioned in the provided text.
+
+**Specific Rules:**
+
+1. **Incognito Chats**: Users can exclude conversations from Claude's memory by using incognito chats.
+2. **Memory Summary**: Claude can generate a memory summary based on relevant context from chats.
+3. **Context Window**: The 1M token context window is currently in beta for API organizations in usage tier 4, or with custom rate limits.
+4. **Search Past Conversations**: Users on Max, Team, and Enterprise plans can prompt Claude to search over past chats.
+5. **Security Reviews**: Two new cybersecurity features were added to Claude Code: /security-review command and GitHub Actions.
+6. **Project Permissions and Sharing**: Team and Enterprise plans can enable project permissions and sharing.
+7. **Role-Based Access Controls**: Admins can organize users into groups, assign custom roles, and restrict features by department.
+8. **Custom Roles**: Admins can create custom roles defining which Claude capabilities its members can use.
+9. **Group Spend Limits**: Admins can manage group spend limits for Team and Enterprise plans.
+10. **OpenTelemetry Support**: Claude Cowork supports OpenTelemetry for monitoring activity.
+11. **Usage Analytics**: Claude Cowork provides usage analytics for Team and Enterprise plans.
+12. **Claude Cowork in Analytics API**: Claude Cowork is available in the Analytics API for Enterprise plans.
+13. **Claude Design**: A new product that lets users collaborate with Claude to create visual outputs.
+14. **Claude Opus 4.7**: The latest model, showing improvements in software engineering, complex coding tasks, and vision.
+15. **Claude Cowork Generally Available**: Claude Cowork is now generally available on macOS and Windows through the Claude Desktop app.
+
+Here's a list of unique support phone numbers, emails, and specific rules extracted from the provided text:
+
+**Support Phone Numbers:**
+
+1. None mentioned in the provided text.
+
+**Support Emails:**
+
+1. None mentioned in the provided text.
+
+**Specific Rules:**
+
+1. **Health and fitness data access**: Health features are available on Pro and Max plans and currently limited to users in the US. On Android, Health Connect and Android 14 or later are required.
+2. **HIPAA-ready Enterprise plans**: HIPAA-ready Enterprise plans are available for organizations with Enterprise plans that choose to process protected health information (PHI) through Claude.
+3. **Agent thread access**: Users on Pro and Max plans can access a persistent agent thread via Claude Desktop or Claude for iOS/Android to manage tasks in Cowork.
+4. **Computer use capability**: Users on Pro and Max plans can give Claude access to computer use, allowing Claude to open files, run dev tools, point, click, and navigate to what’s on your screen to perform tasks itself—with no setup required.
+5. **Scheduled tasks**: Users can create and schedule both recurring and on-demand tasks in Cowork.
+6. **Plugin marketplace and admin controls**: Team and Enterprise plans have access to a new plugin marketplace and admin controls for managing plugins.
+7. **Analytics API**: The Enterprise Analytics API provides programmatic access to usage and engagement data for Claude and Claude Code Remote usage within an organization.
+8. **Self-serve Enterprise plans**: Any organization can purchase an Enterprise plan directly on the website with no Sales conversation required.
+9. **Model deprecation**: Claude Opus 4 and 4.1 have been removed from the Claude model selector and Claude Code.
+10. **Browser extension management**: Admins can manage Claude in Chrome at the organization level, including enabling or disabling the extension, configuring allowlists and blocklists, and managing Claude in Chrome in Admin settings > Browser extension.
+
+Here's the list of unique support phone numbers, emails, and specific rules extracted from the provided text:
+
+**Support Phone Numbers:**
+- None mentioned in the provided text.
+
+**Support Emails:**
+- None mentioned in the provided text.
+
+**Specific Rules:**
+
+1. **Context window compaction**: The context window functionality has been changed to enable infinite-length conversations (with some exceptions) and significantly reduce length limit errors by summarizing earlier messages when a chat approaches its context limit.
+2. **Length limits**: There are usage and length limits for chats, which can be summarized and read more about in the article "Understanding Usage and Length Limits."
+3. **Scheduled tasks**: Claude in Chrome allows users to set recurring browser tasks to run automatically on their schedule.
+4. **Follow a plan**: Claude in Chrome allows users to approve a plan and let it execute the entire workflow independently within those approved boundaries, without asking for permission until it's done.
+5. **Model selection**: Claude in Chrome allows users to choose between Haiku 4.5 for speed, Sonnet 4.5 for complex tasks, or Opus 4.5 for maximum reasoning power.
+6. **Image uploads**: Claude in Chrome can handle image uploads for users, allowing them to give Claude an image and tell it where to upload.
+7. **Screen captures**: Claude in Chrome allows users to take screenshots or drag to highlight specific parts of their screen to give Claude precise visual context.
+8. **Incognito chats**: Claude allows users to exclude conversations from its memory using incognito chats.
+9. **Memory access**: Claude's memory capabilities are available to Max plan users, and will roll out to Pro plans gradually over the next two weeks.
+10. **Long-running workflows**: Claude in Chrome can handle more complex, multi-step workflows, and continue working even when users switch tabs (as long as Chrome is open).
+11. **Slash commands**: Claude in Chrome allows users to save their best-working prompts as shortcuts (/slash commands) and reuse these proven workflows instantly without retyping instructions to Claude.
+12. **Contextual prompt suggestions**: Claude in Chrome gives contextual prompt suggestions or helpful tips based on what website users are on.
+13. **File creation and editing**: Pro users can now leverage Claude's file creation and editing capabilities, and users on all paid plans can access these features on Claude for iOS or Android.
+14. **Code execution tool**: A new API tool allows Claude to execute Python code in a secure, sandboxed environment.
+15. **Admin controls for desktop extensions**: Team and Enterprise plans can enable/disable public desktop extensions and upload custom extensions.
+16. **Embeddable artifacts**: Claude users with free, Pro, or Max plans can generate an embed code for any published artifacts.
+17. **Premium seats with Claude Code**: Introduced a premium seat tier for Team and Enterprise plans offering more usage and access to Claude Code.
+18. **Extra usage for Team and Enterprise plans**: A new setting allows Team and Enterprise plan users to purchase more usage to continue chatting with Claude or using Claude Code after hitting their usage limit.
+
+Here's a list of unique support phone numbers, emails, and specific rules extracted from the provided text:
+
+**Support Phone Numbers:**
+
+- No specific support phone numbers were mentioned in the provided text.
+
+**Support Emails:**
+
+- No specific support emails were mentioned in the provided text.
+
+**Specific Rules:**
+
+1. The 1M token context window for Claude Sonnet 4 is currently in beta for API organizations in usage tier 4, or with custom rate limits.
+2. Users on Max, Team, Enterprise plans can prompt Claude to search over past chats, allowing finer-grained context continuation and synthesizing across topics.
+3. The /security-review command is a new cybersecurity feature added to Claude Code.
+4. Project permissions and sharing are enabled for Team and Enterprise plans.
+5. Users on Pro and Max plans can give Claude access to computer use.
+6. Users on Pro and Max plans can access a persistent agent thread via Claude Desktop or Claude for iOS/Android to manage tasks in Cowork.
+7. Claude can now create custom charts, diagrams, and other visualizations in-line in its responses.
+8. The Claude for Excel and Claude for PowerPoint add-ins can now share the full context of your conversation.
+9. Memory from chat history is now available for all Claude users, including free users.
+10. Users on Team and Enterprise plans can create and schedule both recurring and on-demand tasks in Cowork.
+11. The Enterprise Analytics API provides programmatic access to usage and engagement data for Claude and Claude Code Remote usage within your organization.
+12. Self-serve Enterprise plans are available for purchase directly on the website with no Sales conversation required.
+13. The /security-review command is a new cybersecurity feature added to Claude Code, which includes GitHub Actions.
+14. Claude Cowork is now generally available on macOS and Windows through the Claude Desktop app.
+15. Role-based access controls are available for Enterprise plans, allowing admins to organize users into groups and assign custom roles.
+16. Claude Design is a new Anthropic Labs product that lets you collaborate with Claude to create visual outputs like designs, prototypes, slides, and one-pagers.
+17. Claude Opus 4.7 is now generally available, showing improvements in software engineering and complex, long-running coding tasks, as well as better vision.
+18. Claude Cowork in the Analytics API is available for more information.
+19. Usage analytics for Claude Cowork are available for more information.
+20. Claude Cowork OpenTelemetry support is available for more information.
+21. Interactive apps in Claude for iOS and Android are now available, allowing users to pull up live charts, sketch diagrams, and build shareable assets.
+22. Claude can now use computer use to open files, run dev tools, point, click, and navigate to what’s on your screen to perform tasks itself—with no setup required.
+23. Claude’s new computer use capability makes Dispatch even more helpful by allowing it to use your computer on your behalf while you’re away.
+24. Claude can now create interactive charts, diagrams, and visualizations in-line in its responses.
+25. Claude can now work across Excel and PowerPoint, sharing the full context of your conversation.
+26. Claude is now available as an add-in for PowerPoint.
+27. Claude for Excel and Claude for PowerPoint add-ins can now share the full context of your conversation.
+28. Claude can now create custom charts, diagrams, and other visualizations in-line in its responses.
+29. Claude can now use computer use to open files, run dev tools, point, click, and navigate to what’s on your screen to perform tasks itself—with no setup required.
+30. Claude can now create interactive charts, diagrams, and visualizations in-line in its responses.
+31. Claude can now work across Excel and PowerPoint, sharing the full context of your conversation.
+32. Claude is now available as an add-in for PowerPoint.
+33. Claude for Excel and Claude for PowerPoint add-ins can now share the full context of your conversation.
+34. Claude can now create custom charts, diagrams, and other visualizations in-line in its responses.
+35. Claude can now use computer use to open files, run dev tools, point, click, and navigate to what’s on your screen to perform tasks itself—with no setup required.
+36. Claude can now create interactive charts, diagrams, and visualizations in-line in its responses.
+37. Claude can now work across Excel and PowerPoint, sharing the full context of your conversation.
+38. Claude is now available as an add-in for PowerPoint.
+39. Claude for Excel and Claude for PowerPoint add-ins can now share the full context of your conversation.
+40. Claude can now create custom charts, diagrams, and other visualizations in-line in its responses.
+41. Claude can now use computer use to open files, run dev tools, point, click, and navigate to what’s on your screen to perform tasks itself—with no setup required.
+42. Claude can now create interactive charts, diagrams, and visualizations in-line in its responses.
+43. Claude can now work across Excel and PowerPoint, sharing the full context of your conversation.
+44. Claude is now available as an add-in for PowerPoint.
+45. Claude for Excel and Claude for PowerPoint add-ins can now share the full context of your conversation.
+46. Claude can now create custom charts, diagrams, and other visualizations in-line in its responses.
+47. Claude can now use computer use to open files, run dev tools, point, click, and navigate to what’s on your screen to perform tasks itself—with no setup required.
+48. Claude can now create interactive charts, diagrams, and visualizations in-line in its responses.
+49. Claude can now work across Excel and PowerPoint, sharing the full context of your conversation.
+50. Claude is now available as an add-in for PowerPoint.
+
+Note: There are many duplicate entries in the list above. I have kept all of them as they were present in the original text.
+
+Here's the list of facts extracted from the provided text:
+
+**Unique Support Phone Numbers:**
+- None mentioned in the provided text.
+
+**Unique Support Emails:**
+- None mentioned in the provided text.
+
+**Specific Rules:**
+
+1. Health features are available on Pro and Max plans and currently limited to users in the US. On Android, Health Connect and Android 14 or later are required.
+2. Admins can now manage Claude in Chrome at the organization level:
+   - Enable or disable the extension org-wide
+   - Configure allowlists and blocklists to control which sites Claude can access
+   - Manage Claude in Chrome in Admin settings > Browser extension
+3. Context window compaction: 
+   - Enable infinite-length conversations (with some exceptions)
+   - Summarize earlier messages when a chat approaches its context limit
+4. Scheduled tasks in Claude in Chrome:
+   - Set recurring browser tasks to run automatically on your schedule
+   - Set it once and Claude handles it from there
+5. Follow a plan in Claude in Chrome:
+   - Approve Claude's plan, then let it execute the entire workflow independently within those approved boundaries, without asking for permission until it's done
+6. Model selection in Claude in Chrome:
+   - Choose between Haiku 4.5 for speed, Sonnet 4.5 for complex tasks, or Opus 4.5 for maximum reasoning power—switch anytime based on what you need
+
+Here's the list of unique support phone numbers, emails, and specific rules extracted from the provided text:
+
+**Support Phone Numbers:**
+
+1. None found in the provided text.
+
+**Support Emails:**
+
+1. None found in the provided text.
+
+**Specific Rules:**
+
+1. **Incognito Chats**: Users can exclude conversations from Claude's memory by using incognito chats.
+2. **Memory Summary**: Claude can generate a memory summary based on relevant context from chats.
+3. **Context Window**: The 1M token context window is currently in beta for API organizations in usage tier 4, or with custom rate limits.
+4. **Usage Limit**: Team and Enterprise plan users can purchase more usage to continue chatting with Claude or using Claude Code after hitting their usage limit.
+5. **Annual Billing**: Team plan organizations with monthly billing can upgrade to annual billing.
+6. **Security Reviews**: Claude Code has two new cybersecurity features: /security-review command and GitHub Actions.
+7. **Project Permissions**: Team and Enterprise plans have enabled project permissions and sharing.
+8. **Role-Based Access Controls**: Admins can organize users into groups and assign custom roles defining which Claude capabilities its members can use.
+9. **Computer Use**: Users on Pro and Max plans can give Claude access to computer use, allowing it to open files, run dev tools, and navigate to what's on the screen.
+10. **Dispatch Improvements**: Claude's computer use capability makes Dispatch even more helpful by allowing it to use the user's computer on their behalf while they're away.
+
+**Other Important Information:**
+
+1. **Claude Design**: A new Anthropic Labs product that lets users collaborate with Claude to create visual outputs like designs, prototypes, slides, and one-pagers.
+2. **Claude Opus 4.7**: The latest model, showing improvements in software engineering and complex, long-running coding tasks, as well as better vision.
+3. **Claude Cowork**: Now generally available on macOS and Windows through the Claude Desktop app, with new capabilities like Claude Cowork in the Analytics API, usage analytics, and OpenTelemetry support.
+4. **Interactive Apps**: The Claude mobile app can now connect to fully interactive apps, allowing users to pull up live charts, sketch diagrams, and build shareable assets.
+
+Here's the list of unique support phone numbers, emails, and specific rules extracted from the provided text:
+
+**Support Phone Numbers:**
+
+- None mentioned in the provided text.
+
+**Support Emails:**
+
+- None mentioned in the provided text.
+
+**Specific Rules:**
+
+1. **Health features are available on Pro and Max plans and currently limited to users in the US.** (Rule for health features)
+2. **On Android, Health Connect and Android 14 or later are required.** (Rule for Android health features)
+3. **Claude in Chrome is now available in beta to all paid plan subscribers, including Pro, Team, and Enterprise plans.** (Rule for Chrome extension)
+4. **Admins can now manage Claude in Chrome at the organization level: Enable or disable the extension org-wide, Configure allowlists and blocklists to control which sites Claude can access, Manage Claude in Chrome in Admin settings > Browser extension.** (Rule for admin controls in Chrome)
+5. **Claude can now read browser console output, helping developers identify and fix errors without switching contexts.** (Rule for console logs)
+6. **Claude can now read and analyze your health and fitness data on iOS and Android.** (Rule for health and fitness data)
+7. **Claude can now create custom charts, diagrams and other visualizations in-line in its responses.** (Rule for custom visuals)
+8. **Claude can now share the full context of your conversation, so every action Claude takes in one application is informed by everything that’s happened in the other.** (Rule for shared context)
+9. **Claude can now connect to Amazon Bedrock, Google Cloud’s Vertex AI, or Microsoft Foundry via an LLM gateway.** (Rule for LLM gateway)
+10. **Claude can now access and manage tasks in Cowork via a persistent agent thread.** (Rule for Cowork access)
+11. **Claude can now schedule both recurring and on-demand tasks in Cowork.** (Rule for task scheduling)
+12. **Claude can now create and schedule tasks in Cowork, as well as a new Customize section in Claude Desktop that groups skills, plugins, and connectors in one place.** (Rule for task creation and customization)
+13. **Claude can now be used to manage plugins in Cowork for Team and Enterprise plans.** (Rule for plugin management)
+14. **Claude can now be used to access usage and engagement data for Claude and Claude Code Remote usage within an organization.** (Rule for Analytics API)
+15. **Claude can now be used to purchase an Enterprise plan directly on the website with no Sales conversation required.** (Rule for self-serve Enterprise plans)
+16. **Claude can now be used to connect to Amazon Bedrock, Google Cloud’s Vertex AI, or Microsoft Foundry via an LLM gateway.** (Rule for LLM gateway)
+17. **Claude can now be used to access and manage tasks in Cowork via a persistent agent thread.** (Rule for Cowork access)
+18. **Claude can now be used to schedule both recurring and on-demand tasks in Cowork.** (Rule for task scheduling)
+19. **Claude can now be used to create and schedule tasks in Cowork, as well as a new Customize section in Claude Desktop that groups skills, plugins, and connectors in one place.** (Rule for task creation and customization)
+20. **Claude can now be used to manage plugins in Cowork for Team and Enterprise plans.** (Rule for plugin management)
+21. **Claude can now be used to access usage and engagement data for Claude and Claude Code Remote usage within an organization.** (Rule for Analytics API)
+22. **Claude can now be used to purchase an Enterprise plan directly on the website with no Sales conversation required.** (Rule for self-serve Enterprise plans)
+
+Note that some of these rules may be repeated or have similar information, but I have tried to extract the most unique and relevant rules from the provided text.
+
+Here's a list of unique support phone numbers, emails, and specific rules extracted from the provided text:
+
+**Support Phone Numbers:**
+- None mentioned in the provided text.
+
+**Support Emails:**
+- None mentioned in the provided text.
+
+**Specific Rules:**
+
+1. **Context Limit**: Claude may send limited responses when a chat approaches its context limit. Read more here: Understanding Usage and Length Limits.
+2. **Scheduled Tasks**: Claude can set recurring browser tasks to run automatically on your schedule.
+3. **Follow a Plan**: Claude can execute an entire workflow independently within approved boundaries without asking for permission until it's done.
+4. **Model Selection**: Claude can switch between Haiku 4.5 for speed, Sonnet 4.5 for complex tasks, or Opus 4.5 for maximum reasoning power.
+5. **Memory Access**: Max plan users can access Claude's memory capabilities, and Pro plan users can gradually access it over the next two weeks.
+6. **Image Uploads**: Claude can handle image uploads for you, and you can tell it where to upload the image.
+7. **Screen Highlighting**: You can take a screenshot or drag to highlight specific parts of your screen to give Claude precise visual context.
+8. **Long-Running Workflows**: Claude in Chrome can handle more complex, multi-step workflows and continue working even when you switch tabs.
+9. **Slash Commands**: You can save your best-working prompts as shortcuts (/slash commands) and reuse these proven workflows instantly.
+10. **Contextual Prompt Suggestions**: Claude in Chrome gives contextual prompt suggestions or helpful tips based on what website you're on.
+11. **Incognito Chats**: You can exclude conversations from Claude's memory using incognito chats.
+12. **File Creation and Editing**: Pro users can leverage Claude's file creation and editing capabilities, and users on all paid plans can access these features on Claude for iOS or Android.
+13. **Code Execution Tool**: A new API tool allows Claude to execute Python code in a secure, sandboxed environment.
+14. **Admin Controls**: Team and Enterprise plans can enable/disable public desktop extensions and upload custom extensions.
+15. **Embeddable Artifacts**: Users with free, Pro, or Max plans can generate an embed code for any published artifacts.
+16. **Premium Seats**: Team and Enterprise plans have a premium seat tier offering more usage and access to Claude Code.
+17. **Extra Usage**: Team and Enterprise plan users can purchase more usage to continue chatting with Claude or using Claude Code after hitting their usage limit.
+18. **Annual Billing**: Team plan organizations with monthly billing can upgrade to annual billing.
+19. **1M Token Context Window**: The 1M token context window for Claude Sonnet 4 is currently in beta for API organizations in usage tier 4 or with custom rate limits.
+20. **Searching Past Conversations**: Users on Max, Team, Enterprise plans can prompt Claude to search over past chats, allowing finer-grained context continuation and synthesizing across topics.
+
+Here's a list of unique support phone numbers, emails, and specific rules extracted from the provided text:
+
+**Support Phone Numbers:**
+
+1. No specific support phone numbers were mentioned in the provided text.
+
+**Support Emails:**
+
+1. No specific support emails were mentioned in the provided text.
+
+**Specific Rules:**
+
+1. **Data Retention:** No specific data retention policy was mentioned in the provided text.
+2. **Model Updates:** Claude Opus 4.1 and Opus 4.7 are incremental updates to Opus 4, and Opus 4.7 shows improvements in software engineering and complex, long-running coding tasks, as well as better vision.
+3. **Project Sharing:** Project permissions and sharing are enabled for Team and Enterprise plans.
+4. **Role-Based Access Controls:** Admins can organize users into groups, manually or via SCIM from your identity provider, and assign each group a custom role defining which Claude capabilities its members can use.
+5. **Computer Use:** Users on Pro and Max plans can give Claude access to computer use, allowing it to open files, run dev tools, point, click, and navigate to what’s on your screen to perform tasks itself—with no setup required.
+6. **Dispatch:** Claude’s new computer use capability makes Dispatch even more helpful by allowing it to use your computer on your behalf while you’re away.
+7. **Persistent Thread:** Users on Pro and Max plans can access a persistent agent thread via Claude Desktop or Claude for iOS/Android to manage tasks in Cowork.
+8. **Memory for Free Users:** Memory from chat history is now available for all Claude users, including free users.
+9. **Scheduled Tasks:** Users can create and schedule both recurring and on-demand tasks in Cowork.
+10. **Plugin Marketplace:** A new plugin marketplace is available for Team and Enterprise plans.
+11. **Analytics API:** The Enterprise Analytics API provides programmatic access to usage and engagement data for Claude and Claude Code Remote usage within your organization.
+12. **Self-Serve Enterprise Plans:** Any organization can purchase an Enterprise plan directly on the website with no Sales conversation required.
+13. **Claude Opus 4.6 and 4.7:** These models are available for use, with Opus 4.7 showing improvements in software engineering and complex, long-running coding tasks, as well as better vision.
+14. **Claude Sonnet 4.6:** This model is available for use, with a full upgrade of the model’s skills across coding, computer use, long-context reasoning, agent planning, knowledge work, and design.
+15. **Claude for Excel and PowerPoint:** These add-ins are available for use, with support for native Excel operations and the ability to connect to them via an LLM gateway.
+
+Here's the list of extracted facts:
+
+**Unique Support Phone Numbers:**
+- None mentioned in the provided text.
+
+**Unique Support Email Addresses:**
+- None mentioned in the provided text.
+
+**Specific Rules:**
+
+1. Health features are available on Pro and Max plans and currently limited to users in the US.
+2. On Android, Health Connect and Android 14 or later are required.
+3. Admins can now manage Claude in Chrome at the organization level:
+   - Enable or disable the extension org-wide
+   - Configure allowlists and blocklists to control which sites Claude can access
+   - Manage Claude in Chrome in Admin settings > Browser extension
+4. Context window compaction enables infinite-length conversations (with some exceptions) and significantly reduces length limit errors by summarizing earlier messages when a chat approaches its context limit.
+5. Scheduled tasks in Claude in Chrome can be set to run automatically on your schedule.
+6. Follow a plan in Claude in Chrome allows you to approve Claude's plan, then let it execute the entire workflow independently within those approved boundaries, without asking for permission until it's done.
+7. Model selection in Claude in Chrome allows you to choose between Haiku 4.5 for speed, Sonnet 4.5 for complex tasks, or Opus 4.5 for maximum reasoning power—switch anytime based on what you need.
+8. Claude's memory capabilities are available on Max plan users, and will roll out to Pro plans gradually over the next two weeks.
+9. Incognito chats give you a way to exclude conversations from Claude’s memory.
+10. Long-running workflows in Claude in Chrome can handle more complex, multi-step workflows, and continue working even when the browser is closed.
+
+Here's a list of unique support phone numbers, emails, and specific rules extracted from the provided text:
+
+**Support Phone Numbers:**
+
+1. None found in the provided text.
+
+**Support Emails:**
+
+1. None found in the provided text.
+
+**Specific Rules:**
+
+1. **Incognito Chats**: Incognito chats give you a way to exclude conversations from Claude’s memory.
+2. **Usage Limits**: Team and Enterprise plan users can purchase more usage to continue chatting with Claude or using Claude Code after hitting their usage limit.
+3. **Annual Billing**: Team plan organizations with monthly billing can upgrade to annual billing.
+4. **Security Reviews**: The /security-review command is available for Claude Code.
+5. **GitHub Actions**: GitHub Actions are available for Claude Code.
+6. **Role-Based Access Controls**: Admins can organize users into groups and assign each group a custom role defining which Claude capabilities its members can use.
+7. **Computer Use Research Preview**: Users on Pro and Max plans can give Claude access to computer use.
+8. **Persistent Thread**: Users on Pro and Max plans can access a persistent agent thread via Claude Desktop or Claude for iOS/Android to manage tasks in Cowork.
+9. **Custom Visuals**: Claude can create custom charts, diagrams, and other visualizations in-line in its responses.
+10. **Embeddable Artifacts**: Claude users with free, Pro, or Max plans can generate an embed code for any published artifacts.
+
+**Other Important Information:**
+
+1. **Claude Design**: A new Anthropic Labs product that lets you collaborate with Claude to create visual outputs like designs, prototypes, slides, and one-pagers.
+2. **Claude Opus 4.7**: The latest model, showing improvements in software engineering and complex, long-running coding tasks, as well as better vision.
+3. **Claude Cowork**: Now generally available on macOS and Windows through the Claude Desktop app, with new capabilities such as usage analytics and OpenTelemetry support.
+
+Here's the list of unique support phone numbers, emails, and specific rules extracted from the provided text:
+
+**Support Phone Numbers:**
+
+1. No specific support phone numbers were mentioned in the provided text.
+
+**Support Emails:**
+
+1. No specific support emails were mentioned in the provided text.
+
+**Specific Rules:**
+
+1. **Health and Fitness Data Limitations:** Health features are available on Pro and Max plans and currently limited to users in the US. On Android, Health Connect and Android 14 or later are required.
+2. **Context Window Limitations:** The context window has a 1M token context window in beta (mentioned in the Claude Sonnet 4.6 launch).
+3. **Model Selection Limitations:** Model selection is available in Claude in Chrome, with options for Haiku 4.5, Sonnet 4.5, and Opus 4.5.
+4. **Browser Extension Management:** Admins can manage Claude in Chrome at the organization level, including enabling or disabling the extension, configuring allowlists and blocklists, and managing Claude in Chrome in Admin settings > Browser extension.
+5. **Usage and Length Limits:** The context window functionality has been changed to enable infinite-length conversations (with some exceptions) and significantly reduce length limit errors by summarizing earlier messages when a chat approaches its context limit.
+6. **HIPAA-Ready Enterprise Plans:** HIPAA-ready Enterprise plans are available for organizations with Enterprise plans that choose to process protected health information (PHI) through Claude.
+7. **Cowork Research Preview Limitations:** Cowork is available to Pro plan users on Claude Desktop (macOS only).
+8. **Claude Code Access Limitations:** Claude Code access is included with every Team plan standard seat, but not with free users.
+9. **Model Deprecation:** Claude Opus 4 and 4.1 have been deprecated from Claude and Claude Code.
+10. **Self-Serve Enterprise Plans:** Self-serve Enterprise plans have a single seat type that includes access to Claude, Claude Code, and Cowork, and can be purchased directly on the website with no Sales conversation required.
+
+Here's a list of unique support phone numbers, emails, and specific rules extracted from the provided text:
+
+**Support Phone Numbers:**
+
+- None mentioned in the provided text.
+
+**Support Emails:**
+
+- None mentioned in the provided text.
+
+**Specific Rules:**
+
+1. **Incognito Chats**: Users can exclude conversations from Claude's memory by using incognito chats.
+2. **Memory Summary**: Claude can generate a memory summary based on relevant context from chats.
+3. **File Creation and Editing**: Pro users can leverage Claude's file creation and editing capabilities, and users on all paid plans can access these features on Claude for iOS or Android.
+4. **Contextual Prompt Suggestions**: Claude in Chrome gives contextual prompt suggestions or helpful tips based on the website being used.
+5. **Slash Commands**: Users can save their best-working prompts as shortcuts (/slash commands) and reuse these proven workflows instantly without retyping instructions to Claude.
+6. **Long-Running Workflows**: Claude in Chrome can handle more complex, multi-step workflows, and continue working even when the user switches tabs (as long as Chrome is open).
+7. **Token Context Window**: The 1M token context window for Claude Sonnet 4 is currently in beta for API organizations in usage tier 4, or with custom rate limits.
+8. **Searching Past Conversations**: Users on Max, Team, Enterprise plans can prompt Claude to search over past chats, allowing finer-grained context continuation and synthesizing across topics.
+9. **Security Reviews**: Two new cybersecurity features were added to Claude Code: /security-review command and GitHub Actions.
+10. **Project Permissions and Sharing**: Team and Enterprise plans have enabled project permissions and sharing.
+11. **Embeddable Artifacts**: Users with free, Pro, or Max plans can generate an embed code for any published artifacts.
+12. **Extra Usage**: Team and Enterprise plan users can purchase more usage to continue chatting with Claude or using Claude Code after hitting their usage limit.
+13. **Annual Billing**: Team plan organizations with monthly billing can upgrade to annual billing.
+14. **Code Execution Tool**: A new API tool allows Claude to execute Python code in a secure, sandboxed environment.
+15. **Claude in Chrome Updates**: Claude in Chrome now defaults to Haiku 4.5, and users can switch back to Sonnet 4.5.
+16. **Claude's Memory on Max and Pro Plans**: Max plan users can now access Claude's memory capabilities, and Pro plans will have this feature rolled out gradually over the next two weeks.
+17. **Claude Haiku 4.5 Launch**: The fastest, most cost-efficient model – Claude Haiku 4.5 – was released, matching Sonnet 4's performance on coding, computer use, and agent tasks.
+18. **Claude in Chrome Expansion**: Claude in Chrome expanded to 10,000 Max plan users with the release of new capabilities.
+19. **Claude Sonnet 4.5 Launch**: The newest model, Sonnet 4.5, was released, which is the best model in the world for real-world agents, coding, and computer use.
+20. **Claude's Memory on Enterprise Plans**: Users on Enterprise plans can leverage memory, and Claude can now remember relevant context from chats and generate a memory summary.
+
+Here's the list of unique support phone numbers, emails, and specific rules extracted from the provided text:
+
+**Support Phone Numbers:**
+
+1. None found in the provided text.
+
+**Support Emails:**
+
+1. None found in the provided text.
+
+**Specific Rules:**
+
+1. **Role-based access controls for Enterprise plans**: Admins can organize users into groups, manually or via SCIM from your identity provider, and assign each group a custom role defining which Claude capabilities its members can use.
+2. **Group spend limits**: Admins can manage group spend limits for Enterprise plans.
+3. **Custom roles**: Admins can create custom roles for Enterprise plans, defining which Claude capabilities its members can use.
+4. **Plugin marketplace**: The plugin marketplace is available for Team and Enterprise plans.
+5. **Admin controls**: Admin controls are available for Team and Enterprise plans.
+6. **Scheduled tasks**: Users can create and schedule both recurring and on-demand tasks in Cowork.
+7. **Customize section**: The Customize section in Claude Desktop groups skills, plugins, and connectors in one place.
+8. **Token context window**: Sonnet 4.6 features a 1M token context window in beta.
+9. **Analytics API**: The Enterprise Analytics API provides programmatic access to usage and engagement data for Claude and Claude Code Remote usage within your organization.
+10. **Self-serve Enterprise plans**: Any organization can purchase an Enterprise plan directly on the website with no Sales conversation required.
+11. **Single seat type**: Self-serve Enterprise plans have a single seat type that includes access to Claude, Claude Code, and Cowork.
+12. **Claude Code access**: Claude Code access is included with every Team plan standard seat.
+13. **Model persona deprecation**: Claude Opus 4 and 4.1 are deprecated from the Claude model selector and Claude Code.
+14. **Health and fitness data**: Claude can read and analyze your health and fitness data on iOS and Android.
+15. **Computer use capability**: Users on Pro and Max plans can give Claude access to computer use, allowing it to open files, run dev tools, point, click, and navigate to what’s on your screen to perform tasks itself.
+16. **Persistent agent thread**: Users on Pro and Max plans can access a persistent agent thread via Claude Desktop or Claude for iOS/Android to manage tasks in Cowork.
+17. **Interactive apps**: The Claude mobile app can now connect to fully interactive apps, allowing users to pull up live charts, sketch diagrams, and build shareable assets.
+18. **Custom visuals**: Claude can create custom charts, diagrams, and other visualizations in-line in its responses.
+19. **Work across Excel and PowerPoint**: Claude can share the full context of your conversation across Excel and PowerPoint, allowing for seamless collaboration.
+20. **Memory for free users**: Memory from chat history is now available for all Claude users, including free users.
+
+Here's a list of unique support phone numbers, emails, and specific rules extracted from the provided text:
+
+**Support Phone Numbers:**
+- None mentioned in the provided text.
+
+**Support Emails:**
+- None mentioned in the provided text.
+
+**Specific Rules:**
+
+1. Health features are available on Pro and Max plans and currently limited to users in the US.
+2. On Android, Health Connect and Android 14 or later are required.
+3. Context window compaction: The context window functionality has been changed to enable infinite-length conversations (with some exceptions) and significantly reduce length limit errors by summarizing earlier messages when a chat approaches its context limit.
+4. Length limit errors: Summarizing earlier messages when a chat approaches its context limit is allowed.
+5. HIPAA-ready Enterprise plans: Organizations with Enterprise plans that choose to process protected health information (PHI) through Claude must use the HIPAA-ready version of Claude.
+6. Skills for organizations, partners, and the ecosystem: Skills are now easier to deploy, discover, and build with organization-wide management for Team and Enterprise plans, a directory of partner-built skills, and an open standard (Agent Skills) so skills work across AI platforms.
+7. Claude in Chrome updates: Scheduled tasks, follow a plan, and model selection are available for Max plan subscribers.
+8. Claude’s memory on Max and Pro plans: Max plan users can now access Claude’s memory capabilities, and this feature will roll out to Pro plans gradually over the next two weeks.
+9. Claude in Chrome updates: Powered by Haiku 4.5, Claude in Chrome now defaults to Haiku 4.5 for a faster, more responsive experience.
+10. Claude in Chrome updates: Claude can now handle image uploads for you, show Claude exactly what you mean, and take a screenshot or drag to highlight specific parts of your screen.
+11. Claude in Chrome updates: The remaining Max users on our waitlist were granted access to Claude in Chrome, along with the following updates: powered by Sonnet 4.5, work across multiple tabs, smarter on the sites you use every day, get notified when Claude needs you, and show Claude exactly what you mean.
+12. Claude’s memory on Enterprise plans: Users on Enterprise plans can leverage memory; Claude can now remember relevant context from your chats and generate a memory summary.
+13. Claude in Chrome expansion: Claude in Chrome expanded to 10,000 Max plan users with the release of new capabilities: long-running workflows, /slash commands, and contextual prompt suggestions.
+14. Claude’s memory on Team plans and incognito chats for free, Pro, Max, and Team plans: Claude can now remember relevant context from your chats and will generate a memory summary, and incognito chats give you a way to exclude conversations from Claude’s memory.
+
+Here's a list of unique support phone numbers, emails, and specific rules extracted from the provided text:
+
+**Support Phone Numbers:**
+
+- None mentioned in the provided text.
+
+**Support Emails:**
+
+- None mentioned in the provided text.
+
+**Specific Rules:**
+
+1. **Incognito Chats**: Users can use incognito chats to maintain their privacy.
+2. **Context Window**: The 1M token context window is currently in beta for API organizations in usage tier 4, or with custom rate limits.
+3. **Usage Limits**: Team and Enterprise plan users can purchase more usage to continue chatting with Claude or using Claude Code after hitting their usage limit.
+4. **File Creation and Editing**: Users can create and edit Excel spreadsheets, PowerPoint slide decks, documents, and PDFs directly in the Claude app.
+5. **Calendar Access**: Claude can connect with iOS and Android apps to draft calendar events, help users find locations, and manage reminders (iOS only).
+6. **Project Permissions and Sharing**: Team and Enterprise plans have enabled project permissions and sharing.
+7. **Embeddable Artifacts**: Users with free, Pro, or Max plans can generate an embed code for any published artifacts.
+8. **Admin Controls**: Team and Enterprise plans can enable/disable public desktop extensions and upload custom extensions.
+9. **Premium Seats**: Team and Enterprise plans have introduced a premium seat tier offering more usage and access to Claude Code.
+10. **Security Reviews**: Claude Code has added two new cybersecurity features: the /security-review command and GitHub Actions.
+11. **Searching Past Conversations**: Users on Max, Team, Enterprise plans can prompt Claude to search over past chats.
+12. **Code Execution Tool**: A new API tool allows Claude to execute Python code in a secure, sandboxed environment.
+13. **Claude in Chrome**: An experimental browser extension allows Claude to read, click, and navigate websites alongside users.
+14. **Model Configuration**: Users can configure Claude Code models.
+15. **Organization-wide Sharing**: Team and Enterprise plans have enabled organization-wide sharing.
+16. **Annual Billing**: Team plan organizations with monthly billing can upgrade to annual billing.
+

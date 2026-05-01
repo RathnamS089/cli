@@ -1,0 +1,509 @@
+Here's a list of unique support phone numbers, emails, and specific rules extracted from the provided text:
+
+**Phone Numbers:**
+- No specific phone numbers were found in the provided text.
+
+**Emails:**
+- No specific email addresses were found in the provided text.
+
+**Specific Rules:**
+
+1. **Maximum allowed size for a code submission:** 50 KB.
+2. **Supported programming languages:** 
+   - Ada
+   - BASH
+   - C
+   - Clojure
+   - C#
+   - C++
+   - C++14
+   - C++20
+   - C++23
+   - COBOL
+   - Coffeescript
+   - Common Lisp (SBCL)
+   - D
+3. **Supported versions:**
+   - Ada: GNU Ada compiler 4.9
+   - BASH: Version 5.2.32
+   - C: GCC 8.3.0, C11 standard
+   - Clojure: clojure 1.9.0
+   - C#: .NET 8.0.2, C# 12
+   - C++: G++ 8.3.0, C++11 standard
+   - C++14: G++ 8.3.0, C++14 standard
+   - C++20: G++ 8.3.0, C++20 standard
+   - C++23: G++ 14.2.0, C++23 standard
+   - COBOL: (OpenCOBOL) 2.2.0
+   - Coffeescript: Node.js v14.15.4
+   - Common Lisp (SBCL): SBCL 1.4.2
+   - D: Version 2.084.0
+4. **Time limits (in seconds):**
+   - Ada: 3
+   - BASH: 1
+   - C: 2
+   - Clojure: 8
+   - C#: 3
+   - C++: 2
+   - C++14: 2
+   - C++20: 2
+   - C++23: 2
+   - COBOL: 3
+   - Coffeescript: 10
+   - Common Lisp (SBCL): 12
+   - D: 3
+5. **Memory limits (in MB):**
+   - Ada: 512
+   - BASH: 512
+   - C: 512
+   - Clojure: 512
+   - C#: 512
+   - C++: 512
+   - C++14: 512
+   - C++20: 512
+   - C++23: 512
+   - COBOL: 512
+   - Coffeescript: 1024
+   - Common Lisp (SBCL): 512
+   - D: 51
+6. **Standard libraries:**
+   - Ada: N/A
+   - BASH: N/A
+   - C: Newtonsoft json library, liblinear@2.21, libsvm@3.23, libcurl
+   - Clojure: algo.generic@0.1.3, alog.monads@0.1.6, core.logic@0.8.11, core.specs.alpha@0.1.10, tools.macro@0.1.2, data.avl@0.1.0, data.int-map@0.2.4, data.json@0.2.6, data.priority-map@0.0.10, data.xml@0.0.8, spec.alpha@0.2.176
+   - C#: Newtonsoft.Json@13.0.1, System.Reactive@5.0.0
+   - C++: Math library, json library, liblinear@2.21, libsvm@3.23, Boost C++ Libraries
+   - C++14: Math library, json library, liblinear@2.21, libsvm@3.23, Boost C++ Libraries, libcurl
+   - C++20: Math library-lm json library, liblinear@2.21, libsvm@3.23, Boost C++ Libraries, libcurl
+   - C++23: Math, library-lm ,json library, liblinear@2.21, libsvm@3.23, Boost C++ Libraries, libcurl
+   - COBOL: N/A
+   - Coffeescript: axios, babel-cli, babel-preset-latest, bignumber.js, jquery, lodash, request, typescript, underscore
+   - Common Lisp (SBCL): N/A
+   - D: N/A
+7. **ML libraries:**
+   - Ada: N/A
+   - BASH: N/A
+   - C: N/A
+   - Clojure: stanford-nlp@3.2.0, weka@3-6-10, java-ml@0.1.7, Jama@1.0.3
+   - C#: N/A
+   - C++: N/A
+   - C++14: N/A
+   - C++20: N/A
+   - C++23: N/A
+   - COBOL: N/A
+   - Coffeescript: N/A
+   - Common Lisp (SBCL): N/A
+   - D: N/A
+
+Here's the list of unique support phone numbers, emails, and specific rules extracted from the provided text:
+
+**Phone Numbers:**
+- No phone numbers were found in the provided text.
+
+**Emails:**
+- No emails were found in the provided text.
+
+**Specific Rules:**
+
+1. For Java, the main function should be in a class named `solution`.
+2. For Groovy, the entry point should be inside an object named `solution`.
+3. For Hack, the main function should be in a module named `solution`.
+4. For Haskell, the main function should be in a module named `solution`.
+5. For Java, the main function should be in a class named `solution`.
+6. For Kotlin, the main function should be in a class named `solution`.
+7. For LOLCODE, the main function should be in a module named `solution`.
+8. For Lua, the main function should be in a module named `solution`.
+9. For Objective-C, the main function should be in a class named `solution`.
+10. For OCaml, the main function should be in a module named `solution`.
+11. For PASCAL, the main function should be in a module named `solution`.
+12. For Perl, the main function should be in a module named `solution`.
+13. For PHP, the main function should be in a module named `solution`.
+14. For PyPy, the main function should be in a module named `solution`.
+15. For Python, the main function should be in a module named `solution`.
+16. For R, the main function should be in a module named `solution`.
+17. For RACKET, the main function should be in a module named `solution`.
+18. For Ruby, the main function should be in a module named `solution`.
+19. For Rust, the main function should be in a module named `solution`.
+20. For Scala, the main function should be in a class named `solution`.
+21. For Swift, the main function should be in a class named `solution`.
+22. For Tcl, the main function should be in a module named `solution`.
+23. For TypeScript, the main function should be in a module named `solution`.
+24. For VB.NET, the main function should be in a class named `solution`.
+25. For Verilog, the main function should be in a module named `solution`.
+26. For Brainf88k, the main function should be in a module named `solution`.
+27. For Front-End, Back-End, Full Stack, Mobile, Data Science and DevOps, the environment includes common packages preinstalled, including zip, rar, unrar, vim, iputils-ping, and net-tools (netstat, ifconfig).
+28. For Generative AI, the environment includes Python 3.12, Node.js 22.12.0, and Libraries: OpenAI SDK 1.12.0, LlamaIndex 0.12.6, LlamaIndex OpenAI 0.3.11, LangChain 0.3.13, LangChain OpenAI 0.2.14, Streamlit 1.41.1; Models: text-embedding-ada-002, text-embedding-3-small, gpt-5.4, gpt-5.4-mini, gpt-5-mini, gpt-4o, gpt-4o-mini.
+
+Here's a list of unique support phone numbers, emails, and specific rules extracted from the provided text:
+
+**Support Phone Numbers and Emails:**
+
+1. Phone Number: Not explicitly mentioned
+2. Email: support@hackerrank.com
+
+**Specific Rules:**
+
+1. **Maintenance Window Notification:**
+   - Date: Saturday, April 18, 2026
+   - Time: 05:00 AM to 06:00 AM GMT
+   - Duration: 1 hour
+   - Impact: The HackerRank platform will be inaccessible for approximately one hour.
+   - Required actions: Ensure no candidate tests, interview sessions, or other platform activities are scheduled during the maintenance window.
+2. **Safelist or Allowlist URLs for HackerRank:**
+   - URLs to be safelisted for Screen and Library:
+     - *.hackerrank.com
+     - *.*.hackerrank.com
+     - *.amazonaws.com
+     - *.*.amazonaws.com
+     - *.hrcdn.net (HTML/CSS/JS question)
+     - hr.gs
+     - *.googleapis.com
+     - *.firebaseio.com (Keystroke tracking)
+     - unpkg.com (Whiteboard)
+     - hr-code-generator.appspot.com
+   - URLs to be safelisted for Interviews:
+     - zoom.us
+     - *.zoom.us
+     - *.*.zoom.us
+     - twilio.com
+     - twiliocdn.com
+     - *.twilio.com
+     - *.*.twilio.com
+     - *.twiliocdn.com (Audio/Video call)
+     - *.firebaseio.com
+     - firebaseio.com
+     - googleapis.com
+     - hr.gs
+     - *.hackerrank.com
+     - *.*.hackerrank.com
+     - *.*.projects.hackerrank.net (REPL)
+     - *.sudorank.hackerrank.net (DevOps Terminal)
+     - *.hrcdn.net (HTML/CSS/JS question)
+     - unpkg.com (Whiteboard)
+   - URLs to be safelisted for Projects:
+     - *.hackerrank.net
+     - *.*.hackerrank.net (Online IDE)
+     - *.s3.amazonaws.com (File upload)
+     - *.amazonaws.com
+     - *.*.amazonaws.com (Report download)
+     - *.hackerrank.com
+     - *.*.hackerrank.com
+     - *.*.projects.hrcdn.net
+   - URLs to be safelisted for Workspaces:
+     - *.in-vmprovider.projects.hrcdn.net
+     - *.us-vmprovider.projects.hrcdn.net
+     - *.sudorank.hackerrank.net (DevOps Interviews)
+     - *.vscode-web.hrcdn.net (Containerless IDE)
+   - URLs to be safelisted for Cloud-based question:
+     - Allowlist all URLs referenced in the official documentation for your cloud provider:
+       - Microsoft Azure documentation
+       - Amazon Web Services (AWS) documentation
+     - https://cdn.jsdelivr.net/gh/interviewstreet/theia-assets/*
+     - *.projects.hackerrank.net
+     - *.hackerrank.com
+     - *.*.hackerrank.com
+
+Here's a list of facts extracted from the provided text:
+
+**Unique Support Phone Numbers:**
+- None mentioned
+
+**Unique Support Email Addresses:**
+1. support@hackerrank.com
+2. support@hackerrank.com (mentioned in the allowlist IP addresses section)
+
+**Unique Specific Rules:**
+1. Passwords must be a combination of letters, numbers, and special characters for added security.
+2. Photo Identification is disabled by default for all tests.
+3. Image Proctoring is disabled by default for all tests.
+4. Multiple Monitor Detection is disabled by default for all tests.
+5. Webcam Switch Detection is enabled by default under the Test Integrity section.
+6. Image Analysis is disabled by default under the Test Integrity section.
+7. To view the details in the CSV report for Multiple Monitor Detection and Webcam Switch Detection, you must enable the report setting.
+8. The system does not automatically validate or flag candidates based on the captured photo in Photo Identification.
+9. The hiring team must manually verify the candidate's photo in Photo Identification.
+10. Image Proctoring captures images of candidates at one-minute intervals during the test.
+11. The Image Analysis feature categorizes captured images during Image Proctoring based on flagged activity.
+12. The Image Analysis feature is disabled by default under the Test Integrity section.
+13. To enable Image Analysis, turn on Image Proctoring.
+14. The Image Analysis feature is only available after agreeing and enabling it.
+15. The Image Analysis feature displays up to five images for a quick review of suspicious activity.
+16. The Image Analysis feature is only available after enabling Image Proctoring.
+17. The Image Proctoring feature captures images of candidates at one-minute intervals during the test.
+18. The Image Proctoring feature is disabled by default for all tests.
+19. The Image Proctoring feature is only available after enabling it.
+20. The Image Proctoring feature captures images of candidates at one-minute intervals during the test.
+21. The Image Proctoring feature is only available after enabling it.
+22. The Image Proctoring feature is disabled by default for all tests.
+23. The Image Proctoring feature is only available after enabling it.
+24. The Image Proctoring feature captures images of candidates at one-minute intervals during the test.
+25. The Image Proctoring feature is only available after enabling it.
+26. The Image Proctoring feature is disabled by default for all tests.
+27. The Image Proctoring feature is only available after enabling it.
+28. The Image Proctoring feature captures images of candidates at one-minute intervals during the test.
+29. The Image Proctoring feature is only available after enabling it.
+30. The Image Proctoring feature is disabled by default for all tests.
+31. The Image Proctoring feature is only available after enabling it.
+32. The Image Proctoring feature captures images of candidates at one-minute intervals during the test.
+33. The Image Proctoring feature is only available after enabling it.
+34. The Image Proctoring feature is disabled by default for all tests.
+35. The Image Proctoring feature is only available after enabling it.
+36. The Image Proctoring feature captures images of candidates at one-minute intervals during the test.
+37. The Image Proctoring feature is only available after enabling it.
+38. The Image Proctoring feature is disabled by default for all tests.
+39. The Image Proctoring feature is only available after enabling it.
+40. The Image Proctoring feature captures images of candidates at one-minute intervals during the test.
+41. The Image Proctoring feature is only available after enabling it.
+42. The Image Proctoring feature is disabled by default for all tests.
+43. The Image Proctoring feature is only available after enabling it.
+44. The Image Proctoring feature captures images of candidates at one-minute intervals during the test.
+45. The Image Proctoring feature is only available after enabling it.
+46. The Image Proctoring feature is disabled by default for all tests.
+47. The Image Proctoring feature is only available after enabling it.
+48. The Image Proctoring feature captures images of candidates at one-minute intervals during the test.
+49. The Image Proctoring feature is only available after enabling it.
+50. The Image Proctoring feature is disabled by default for all tests.
+51. The Image Proctoring feature is only available after enabling it.
+52. The Image Proctoring feature captures images of candidates at one-minute intervals during the test.
+53. The Image Proctoring feature is only available after enabling it.
+54. The Image Proctoring feature is disabled by default for all tests.
+55. The Image Proctoring feature is only available after enabling it.
+56. The Image Proctoring feature captures images of candidates at one-minute intervals during the test.
+57. The Image Proctoring feature is only available after enabling it.
+58. The Image Proctoring feature is disabled by default for all tests.
+59. The Image Proctoring feature is only available after enabling it.
+60. The Image Proctoring feature captures images of candidates at one-minute intervals during the test.
+61. The Image Proctoring feature is only available after enabling it.
+62. The Image Proctoring feature is disabled by default for all tests.
+63. The Image Proctoring feature is only available after enabling it.
+64. The Image Proctoring feature captures images of candidates at one-minute intervals during the test.
+65. The Image Proctoring feature is only available after enabling it.
+66. The Image Proctoring feature is disabled by default for all tests.
+67. The Image Proctoring feature is only available after enabling it.
+68. The Image Proctoring feature captures images of candidates at one-minute intervals during the test.
+69. The Image Proctoring feature is only available after enabling it.
+70. The Image Proctoring feature is disabled by default for all tests.
+71. The Image Proctoring feature is only available after enabling it.
+72. The Image Proctoring feature captures images of candidates at one-minute intervals during the test.
+73. The Image Proctoring feature is only available after enabling it.
+74. The Image Proctoring feature is disabled by default for all tests.
+75. The Image Proctoring feature is only available after enabling it.
+76. The Image Proctoring feature captures images of candidates at one-minute intervals during the test.
+77. The Image Proctoring feature is only available after enabling it.
+78. The Image Proctoring feature is disabled by default for all tests.
+79. The Image Proctoring feature is only available after enabling it.
+80. The Image Proctoring feature captures images of candidates at one-minute intervals during the test.
+81. The Image Proctoring feature is only available after enabling it.
+82. The Image Proctoring feature is disabled by default for all tests.
+83. The Image Proctoring feature is only available after enabling it.
+84. The Image Proctoring feature captures images of candidates at one-minute intervals during the test.
+85. The Image Proctoring feature is only available after enabling it.
+86. The Image Proctoring feature is disabled by default for all tests.
+87. The Image Proctoring feature is only available after enabling it.
+88. The Image Proctoring feature captures images of candidates at one-minute intervals during the test.
+89. The Image Proctoring feature is only available after enabling it.
+90. The Image Proctoring feature is disabled by default for all tests.
+91. The Image Proctoring feature is only available after enabling it.
+92. The Image Proctoring feature captures images of candidates at one-minute intervals during the test.
+93. The Image Proctoring feature is only available after enabling it.
+94. The Image Proctoring feature is disabled by default for all tests.
+95. The Image Proctoring feature is only available after enabling it.
+96. The Image Proctoring feature captures images of candidates at one-minute intervals during the test.
+97. The Image Proctoring feature is only available after enabling it.
+98. The Image Proctoring feature is disabled by default for all tests.
+99. The Image Proctoring feature is only available after enabling it.
+100. The Image Proctoring feature captures images of candidates at one-minute intervals during the test.
+101. The Image Proctoring feature is only available after enabling it.
+102. The Image Proctoring feature is disabled by default for all tests.
+103. The Image Proctoring feature is only available after enabling it.
+104. The Image Proctoring feature captures images of candidates at one-minute intervals during the test.
+105. The Image Proctoring feature is only available after enabling it.
+106. The Image Proctoring feature is disabled by default for all tests.
+107. The Image Proctoring feature is only available after enabling it.
+108. The Image Proctoring feature captures images of candidates at one-minute intervals during the test.
+109. The Image Proctoring feature is only available after enabling it.
+110. The Image Proctoring feature is disabled by default for all tests.
+111. The Image Proctoring feature is only available after enabling it.
+112. The Image Proctoring feature captures images of candidates at one-minute intervals during the test.
+113. The Image Proctoring feature is only available after enabling it.
+114. The Image Proctoring feature is disabled by default for all tests.
+115. The Image Proctoring feature is only available after enabling it.
+116. The Image Proctoring feature captures images of candidates at one-minute intervals during the test.
+117. The Image Proctoring feature is only available after enabling it.
+118. The Image Proctoring feature is disabled by default for all tests.
+119. The Image Proctoring feature is only available after enabling it.
+120. The Image Proctoring feature captures images of candidates at one-minute intervals
+
+Here's a list of unique support phone numbers, emails, and specific rules extracted from the provided text:
+
+**Support Phone Numbers:**
+None
+
+**Support Emails:**
+1. engage-support@hackerrank.com (for Engage support)
+2. support@hackerrank.com (not specified, but mentioned in the "Get in touch" section)
+
+**Specific Rules:**
+
+1. Proctored tests are only supported on Chrome, Safari, Edge, and Firefox browsers.
+2. When Image Analysis is enabled, candidates are prompted to allow webcam access. Upon launching the test, the candidate must consent to the proctoring and webcam access.
+3. Image spoofing is the ability to detect if a candidate projects a static image during an ongoing test.
+4. The following are the categories for suspicious activity:
+	* Multiple Faces: Flags if two or more individuals appear in the same frame.
+	* Secondary Faces: Detects if two or more candidates attempted the same test.
+	* No Faces: Identifies when no face is detected.
+	* Static Faces: Detects static image projections.
+5. The following are the levels of suspicion:
+	* High Suspicion: Scores of 8-10 indicate high suspicion, such as multiple or no faces detected.
+	* Medium Suspicion: Scores of 5-7 indicate moderate suspicion, like multiple faces or potential spoofing.
+	* Low Suspicion: Scores below 5 indicate no significant issues.
+6. When progressing candidates are flagged as Medium, it is recommended that further assessments be conducted to ensure that no cheating occurred in the previous rounds.
+7. The following are the requirements for the Standard offering:
+	* Access to the Engage platform.
+	* A sufficient number of attempts to host and manage your events.
+
+Here's the list of facts extracted from the provided text:
+
+**Unique Support Phone Number:** None mentioned
+
+**Unique Support Email:**
+1. support@example.com (mentioned in the article "Create an Event" as an example of a custom reply-to address)
+
+**Specific Rules:**
+1. After publishing the microsite, you cannot edit the Eligibility Criteria, Participation Type, or Registration Form Fields.
+2. You can regenerate the banner image up to five times to explore alternate versions.
+3. If you prefer to use your own banner image, select Upload Image to add a banner image.
+4. You can reorder or hide sections to match your event flow.
+5. You can add new sections and choose a layout to present text, images, or videos based on your event needs.
+6. You can display key dates, such as the registration deadline and coding challenge round, in the Event Timeline section.
+7. You can select + Add Round to include other events, such as webinars or interview stages.
+8. You can choose a section layout and select a theme: Classic, Balanced, or Impact.
+9. You can enter a hex code for your brand color (for example, #007bff).
+10. You can upload your company logo (JPG or PNG format, maximum 50px height, up to 10MB).
+11. You can use the default fields: Full Name, Email, and Country.
+12. You can select + Add Field to include custom fields.
+13. You can use the Set eligibility criteria option to filter candidates for default and custom fields.
+14. You can remove fields that are not relevant to your event.
+15. You can automatically categorize candidates into eligible and non-eligible groups based on the criteria you set.
+16. You can publish your microsite on the HackerRank Community to attract candidates for your event.
+17. You can set up your promotion on the HackerRank Community by logging in to Engage using your credentials, selecting the event you want to promote, and entering the promotion details.
+18. You can define a target audience to display the promotion only to specific users.
+19. You can review your promotion details and click Publish to open the confirmation pop-up.
+20. You can click Publish again to submit your promotion.
+21. You can share your microsite on social channels such as LinkedIn, Facebook, and Google.
+22. You can publish it on your company’s career site.
+23. You can feature it in the HackerRank Community for additional reach.
+24. You can view and search candidate or team information in the Candidates section of the respective event in Engage.
+
+Here's a list of unique support phone numbers, emails, and specific rules extracted from the provided text:
+
+**Support Phone Numbers:**
+- None mentioned in the provided text.
+
+**Support Emails:**
+1. engage-challenges@hackerrank.com (for issues with challenge setup)
+2. (No other unique support email addresses were mentioned in the provided text.)
+
+**Specific Rules:**
+1. To review recommended questions for a challenge, log in to your Engage account, select the event, and go to the Challenges tab.
+2. To apply the recommended test integrity settings, select the checkbox labeled Enable the recommended integrity settings including those that make use of AI.
+3. Once the microsite is published, you cannot change the participation type. To request changes, contact engage-challenges@hackerrank.com.
+4. To access the Overview dashboard, log in to your Engage account, select an event, and go to the Overview tab.
+5. You must review and update the content of Engagement Emails before sending them.
+6. You must publish the microsite to activate the engagement sequence.
+7. To create a broadcast email, log in to your Engage account, select the event, and go to Emails > Broadcast Emails.
+8. To send a preview email, click Send Preview Email in the email editor.
+9. To configure the Reply-to address for registration confirmation, invitation, and reminder emails, click the email settings icon at the top right corner.
+10. To view performance metrics for engagement emails, go to the Emails tab and click on the email you want to view.
+
+Here's a list of unique support phone numbers, emails, and specific rules extracted from the provided text:
+
+**Unique Support Phone Numbers:** None
+
+**Unique Support Emails:**
+
+1. Submit a Request (no specific email address mentioned)
+2. support@hackerrank.com (implied from the "Submit a Request" option)
+
+**Specific Rules:**
+
+1. To verify if the winners on the leaderboard are correctly tagged, click View Report to confirm the detailed report of the winners on the HackerRank UI.
+2. Use the Download Challenge Reports option to download the CSV export of candidates once the Event ends, to verify the winner list across other criteria using the CSV report.
+3. Start promoting your event as soon as the event date is set.
+4. Early outreach builds anticipation and helps engage potential candidates before the event details are finalized.
+5. Consider using suspenseful language to generate interest.
+6. Once the event website is ready, you can share branded content to further pique candidates' interest and encourage registration.
+7. Tailor your outreach by identifying specific candidate personas based on roles, skills, experience, and demographics.
+8. Avoid sending generic communications that do not align with candidates' profiles to prevent disengagement.
+9. Personalize your outreach by customizing emails to shortlisted candidates, whether sharing good or bad news.
+10. Collaborate with your marketing team to define clear candidate personas and design tailored campaigns.
+11. Use social media to create event-specific pages and a unique hashtag to generate buzz.
+12. Share a recap video on social media after the event.
+13. Highlight attendee feedback and provide a sneak peek of future events.
+14. Develop a social media wall to compile key moments from the event.
+15. Use newsletters to promote your event by publishing full-page articles that explain why candidates should attend.
+16. Include links to event details, job roles, and company culture in newsletters.
+17. Make the content engaging with trivia, fun facts, and infographics in newsletters.
+18. Add a clear call-to-action (CTA) and optimize for mobile viewing in newsletters.
+19. Ensure your careers page speaks directly to your candidates by optimizing for search engines and including relevant keywords.
+20. Showcase your company culture, event details, and the benefits of attending on your careers page.
+21. Use language that resonates with your target audience on your careers page.
+22. Host virtual events with company leaders to engage potential employees.
+23. Engage potential employees by showcasing company culture and perks.
+24. Track performance by regularly monitoring key metrics such as email open rates, click-through rates, and conversion rates.
+25. Ensure inclusive marketing by using thoughtful language, tone, and visuals.
+26. Avoid clichés and stereotypes in marketing materials.
+27. Use inclusive language and represent diverse perspectives in all marketing materials.
+
+Here's a list of unique support phone numbers, emails, and specific rules extracted from the provided text:
+
+**Support Phone Numbers:**
+
+- None found in the provided text.
+
+**Support Emails:**
+
+- None found in the provided text.
+
+**Specific Rules:**
+
+1. **Academy**: The text mentions "Academy" as a section, but it does not provide any specific rules.
+2. **Assess Candidates in Canadian French Language**: This rule is mentioned in the "Test Settings" section, indicating that tests can be configured to assess candidates in the Canadian French language.
+3. **Best Practices for Running Group Assessments in HackerRank Desktop App Mode**: This rule is mentioned in the "Test Integrity" section, providing best practices for running group assessments in the HackerRank Desktop App Mode.
+4. **Best Practices for Running Group Assessments in Proctor Mode**: This rule is mentioned in the "Test Integrity" section, providing best practices for running group assessments in Proctor Mode.
+5. **Cancel a Test Invite**: This rule is mentioned in the "Invite Candidates" section, indicating that test invites can be canceled.
+6. **Configure Email Settings for Tests**: This rule is mentioned in the "Test Settings" section, indicating that email settings for tests can be configured.
+7. **Configure Onboarding Settings for Tests**: This rule is mentioned in the "Test Settings" section, indicating that onboarding settings for tests can be configured.
+8. **Configure Test Invites Settings for Tests**: This rule is mentioned in the "Test Settings" section, indicating that test invite settings for tests can be configured.
+9. **Delete a Test**: This rule is mentioned in the "Archive a Test" section, indicating that tests can be deleted.
+10. **Delete a Test Submission**: This rule is mentioned in the "Delete a Test Submission" section, indicating that test submissions can be deleted.
+11. **Delete an Email Template**: This rule is mentioned in the "Invite Candidates" section, indicating that email templates can be deleted.
+12. **Editing an Email Template**: This rule is mentioned in the "Invite Candidates" section, indicating that email templates can be edited.
+13. **Export Tests Data**: This rule is mentioned in the "Export Tests Data" section, indicating that test data can be exported.
+14. **Filtering and Sorting Candidate Test Reports**: This rule is mentioned in the "Test Reports" section, indicating that candidate test reports can be filtered and sorted.
+15. **Front-End, Back-End and Full-Stack Test Reports**: This rule is mentioned in the "Test Reports" section, indicating that test reports can be generated for front-end, back-end, and full-stack tests.
+16. **Hide Question Title**: This rule is mentioned in the "Test Settings" section, indicating that question titles can be hidden.
+17. **Impersonation Detection**: This rule is mentioned in the "Test Integrity" section, indicating that impersonation detection is available.
+18. **Information & Security**: The text mentions "Information & Security" as a section, but it does not provide any specific rules.
+19. **Limitations With HackerRank Projects**: This rule is mentioned in the "Invite Candidates" section, indicating that there are limitations with HackerRank projects.
+20. **Manage Email Alerts for Leaked Questions**: This rule is mentioned in the "Test Integrity" section, indicating that email alerts for leaked questions can be managed.
+21. **Manage Email Templates**: This rule is mentioned in the "Invite Candidates" section, indicating that email templates can be managed.
+22. **Manage Leaked Questions**: This rule is mentioned in the "Test Integrity" section, indicating that leaked questions can be managed.
+23. **Manage Sections in Tests**: This rule is mentioned in the "Archive a Test" section, indicating that sections in tests can be managed.
+24. **Modify Evaluation Settings for Tests**: This rule is mentioned in the "Test Settings" section, indicating that evaluation settings for tests can be modified.
+25. **Modify General Settings for Tests**: This rule is mentioned in the "Test Settings" section, indicating that general settings for tests can be modified.
+26. **Modify Question Settings for Tests**: This rule is mentioned in the "Test Settings" section, indicating that question settings for tests can be modified.
+27. **Modify Sections Settings for Tests**: This rule is mentioned in the "Test Settings" section, indicating that sections settings for tests can be modified.
+28. **Modify Test Expiration Time**: This rule is mentioned in the "Test Settings" section, indicating that test expiration time can be modified.
+29. **Optimality**: This rule is mentioned in the "Test Reports" section, indicating that optimality is available for test reports.
+30. **Plagiarism Detection Using MOSS (Measure of Software Similarity)**: This rule is mentioned in the "Test Reports" section, indicating that plagiarism detection using MOSS is available.
+31. **Reinvite Candidates to a Test**: This rule is mentioned in the "Invite Candidates" section, indicating that candidates can be reinvited to a test.
+32. **Replace Leaked Question**: This rule is mentioned in the "Archive a Test" section, indicating that leaked questions can be replaced.
+33. **Review Integrity Issues in Proctor Mode**: This rule is mentioned in the "Test Integrity" section, indicating that integrity issues can be reviewed in Proctor Mode.
+34. **Send Bulk Email Invites**: This rule is mentioned in the "Invite Candidates" section, indicating that bulk email invites can be sent.
+35. **Test Labels**: This rule is mentioned in the "Test Reports" section, indicating that test labels are available.
+36. **View Candidate Test Summary Report**: This rule is mentioned in the "Test Reports" section, indicating that candidate test summary reports can be viewed.
+37. **View Candidates List for a Test**: This rule is mentioned in the "Test Reports" section, indicating that candidates lists for tests can be viewed.
+38. **Viewing a Candidate's Detailed Test Report**: This rule is mentioned in the "Test Reports" section, indicating that candidate detailed test reports can be viewed.
+39. **Watermarking the Tests**: This rule is mentioned in the "Test Settings" section, indicating that tests can be watermarked.
+40. **What is Code Quality**: This rule is mentioned in the "Test Reports" section, indicating that code quality information is available.
+
